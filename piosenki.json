@@ -1,5 +1,12 @@
 [
     {
+        "id": "oj-sama-sama",
+        "tytul": "Oj, sama, sama",
+        "region": "Biesiadne",
+        "sprawdzone": true,
+        "tekst": "[bis]\nRef: Oj sama, sama, sama, sama \n[/bis]\n[bis]\nOtwiera się brama, ja idę spać sama,\nBo męża mam drania - to moja rzecz.\n[/bis]\n\n1. Po nocach ciągle mi się marzy\nCała załoga marynarzy.\n[bis]\nKażdego bym chciała, każdemu bym dała,\nA co bym mu dała - to moja rzecz.\n[/bis]\n\n2. Przeleciał pierwszy, drugi, trzeci,\nKażdy na moją cnotę leci.\n[bis]\nJa jemu numerek, a on mi portfelek,\nA co w tym porfelku - to moja rzecz.\n[/bis]"
+    },
+    {
         "id": "a-czyjez-to-dziewcze",
         "tytul": "A czyjeż to dziewcze",
         "region": "Ogólne",
@@ -401,7 +408,7 @@
     {
         "id": "jechali-furmani",
         "tytul": "Jechali furmani",
-        "region": "Ogólne",
+        "region": "Biesiadne",
         "tekst": "1. Jechali furmani, fura za furami,\n[bis]Wzięli mi dziewczynę z czarnymi oczami. [/bis]\n\n2. Sieje się, sieje się, sieje się po lesie,\n[bis]Sieje się tatarką za moją kochanką, [/bis]\n\n3. Za moją kochanką, za tą frymuśnicą,\n[bis]Com ja za nią oddał dwa worki pszenicy. [/bis]\n\n4. Dwa worki pszenicy i trzy worki owsa,\n[bis]A ta frymuśnica za innego poszła. [/bis]\n\n5. Rąbaj, koniu, rąbaj, dam ci tatarczanki,\n[bis]Wyrąbaj drożynę do mojej kochanki. [/bis]\n[51]",
         "sprawdzone": true
     },
@@ -1187,6 +1194,223 @@
         "tytul": "5. Tańcuj, tańcuj, żywczaneczko",
         "region": "Mieszczanie Żywieccy",
         "tekst": "1. Tańcuj, tańcuj, żywczaneczko,\nObok ciebie żywczak pan,\nBo muzyczka już przygrywa\nSkoczne ram pam, pam, pam, pam.\n\n2. Kroczkiem drobnym i zalotnym\nPoderwij się żwawo w tan.\nUśmiechnij się, przechył główkę,\nBo kawaler tobie rad.",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-mojem-ogrodecku",
+        "tytul": "2. W mojem ogródecku",
+        "region": "Lublin",
+        "tekst": "[chl]\n1. W mojem ogródecku rośnie rózycka,\nNapój mi, Maniusiu, mego kónicka.\n[/chl]\n[bis]\n[dzi]\n-Nie chce, nie nie napoje, bo sie kónia boje,\nBo sie kónia boje, bom jesce młodo.\n[/dzi]\n[/bis]\n\n\n[chl]\n2. W mojem ogródecku rośnie rozmaryn,\nPowidz mi, Maniusiu, kto cie łomaniuł.\n[/chl]\n[bis]\n[dzi]\n- Jasieńkowe łocka, Jasieńkowe łocka,\nBo sie w mojem sercu tak zakochały.\n[/dzi]\n[/bis]\n\n\n[chl]\n3. W mojem ogródecku rośnie jagoda,\nPowidz mi, Maniusiu, cyś była młodo.\n[/chl]\n[bis]\n[dzi]\n- Jo zem była młodo, jak w boru jagoda,\nJak w boru jagoda, kochanecku mój.\n[/dzi]\n[/bis]\n\n\n[chl]\n4. W mojem ogródecku rośnie lelija,\nPowidz mi, Maniusiu, cy bedzies moja.\n[/chl]\n[bis]\n[dzi]\n- Skądze jo mom wiedzić i tobie powiedzić,\nSkądze jo mom wiedzić, cy mnie mama do?\n[/dzi]\n[/bis]",
+        "sprawdzone": true
+    },
+    {
+        "id": "w-murowanej-piwnicy",
+        "tytul": "3. W murowanej piwnicy",
+        "region": "Podhale",
+        "tekst": "1. W murowanej piwnicy\nTańcowali zbójnicy.\nKazali se piknie grać\nI na nózki spozirać. bis\n\n2. Tańcowałbyk, kiebyk móg,\nKiebyk ni mioł krzywyk nóg.\nA ze krzywe nózki mom,\nKie podskoce, to sie gnom. bis\n\n3. Hej, ty baca, baca nos,\nDobryk chłopców na zbój mos,\nJesce byś ik lepsyk mioł, bis\nHej, kiebyś im syra doł.\n\n4. Poza bucki, poza pniok,\nKto wyskocy, bedzie chłop,\nA jo taki zuchwalec,\nCo wyskoce na palec. bis\n\n5. Tańcuj, Jantoś, ze mną tyz,\nUpiece ci w piecu mys.\nByłabyk ci upiekła,\nIno, psiokrew, uciekła. bis\n\n6. Ej, zbójnicek, zbójnicek\nWyrubał se chodnicek.\nWyrubał se i droge,\nJo mu zrównać ni moge. bis\n\n7. Łapił zbójnik zbójnicke,\nPotargał jej spódnicke.\nA zbójnicka za nim, za nim,\nPotargała cuzke na nim. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-naszej-wiosce",
+        "tytul": "4. W naszej wiosce",
+        "region": "Mazowsze",
+        "tekst": "1. W naszej wiosce uciechy,\nOj, nie mało to będzie,\nKiedy Jaśko muzykant\nDo skrzypeczek zasiędzie.\n\nRef.: Tini, tini, tini na skrzypkach,\nCichuteńko zapiska,\nAż się wezmą pod boki\nZadziwieni ludziska. bis\n\n2. I będą się dziwować,\nI będą się pytali:\n- A skądżeście takiego\nMuzykanta dostali?\n\nRef.: Tini, tini, tini...\n\n3. I pchają się do izby,\nI pchają się do sieni:\n- A skądżeście takiego\nMuzykanta tu wzieni?\n\nRef.: Tini, tini, tini...",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-polu-grusza-stoi",
+        "tytul": "5. W polu grusza stoi",
+        "region": "Rzeszów",
+        "tekst": "1. W polu grusza stoi,\nSłodkie gruszki rodzi.\n- Powiedz, powiedz, moja miła,\nKto do ciebie chodzi. bis\n\n2.Nikt do mnie nie chodzi,\nJak gwiazdy nade mną,\nTylko ten mój kochaneczek,\nCo tańcował ze mną. bis\n\n3. Przyszedł on z wieczora\nNa moje podwórko.\nWstawaj, wstawaj, moja miła,\nOtwórz mi okienko. bis\n\n4. Okna nie otworzę,\nBo się mamy boję.\nMam ja chłopców na tysiące,\nO ciebie nie stoję. bis\n\n5.-Nie stoisz ty o mnie,\nO konía mojego.\nPo coś mi go uwiązała\nU żłobu pustego? bis\n\n6. U żłobu pustego,\nPrzy gołej drabinie.\nBywaj zdrowa, moja miła,\nJa jadę do innej. bis\n\n7. Wyszła przed ganeczek,\nJak lelija biała.\n- Powróć, powróć, mój Jasieńku,\nJam cię nie poznała. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-poniedzialek-rano",
+        "tytul": "6. W poniedziałek rano",
+        "region": "Ogólne",
+        "tekst": "1. W poniedziałek rano\nKosił ojciec siano,\nKosił ojciec, kosił ja,\nKosiliśmy obydwa. bis\n\n2. A we wtorek rano\nGrabił ojciec siano,\nGrabił ojciec, grabił ja,\nGrabiliśmy obydwa. bis\n\n3. A we środę rano\nSuszył ojciec siano,\nSuszył ojciec, suszył ja,\nSuszyliśmy obydwa. bis\n\n4. A we czwartek rano\nZwoził ojciec siano,\nZwoził ojciec, zwoził ja,\nZwoziliśmy obydwa. bis\n\n5. A zaś w piątek rano\nSprzedał ojciec siano,\nSprzedał ojciec, sprzedał ja,\nSprzedaliśmy obydwa. bis\n\n6. A w sobotę rano\nPrzepił ojciec siano,\nPrzepił ojciec, przepił ja,\nPrzepiliśmy obydwa. bis\n\n7. A w niedzielę z rana\nJuż nie było siana,\nPłakał ojciec, płakał ja,\nPłakaliśmy obydwa. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-zielonym-gaiku-jelen-wode-pije",
+        "tytul": "W zielonym gaiku",
+        "region": "Warmii",
+        "tekst": "[dzi]\n1. W zielonym gaiku jeleń wodę pije,\n[bis]\nDla ciebie, kochanie, dla ciebie ja żyję.\n[/bis]\n[/dzi]\n\n\n[chl]\n2. W zielonym gaiku ptaszęta śpiewają,\n[bis]\nNajlepsze dziewczęta, co buziaka dają.\n[/bis]\n[/chl]\n\n\n[dzi]\n3. Buzi bym ci dała, ale byś powiedział,\n[bis]\nA ja bym (ty byś) tak chciała, coby nikt nie wiedział.\n[/bis]\n[/dzi]\n\n\n[dzi]\n4. A jakbyś powiedział, tobym się wstydziła,\n[bis]\nŻeś ty mnie (Żem ja cię) całował, jam (tyś) się nie broniła.\n[/bis]\n[/dzi]",
+        "sprawdzone": true
+    },
+    {
+        "id": "w-zielonym-gaiku-ptaskowie-spiewaja",
+        "tytul": "8. W zielonym gaiku ptaszkowie śpiewają",
+        "region": "Warmii",
+        "tekst": "1. W zielonym gaiku\nPtaszkowie śpiewają.\nMojego Jasieńka /bis\nNa wojnę wołają.\n\n2. Siadaj, Jasiu, siadaj,\nKonik osiodłany.\nKomu mnie zostawiasz, /bis\nJasieńku kochany?\n\n3. Zostawiam ja ciebie\nPanu Bogu w niebie,\nA za roczek, za dwa /bis\nPowrócę do ciebie.\n\n4. Wyszło to już roczek,\nWyszło i półtora,\nA nie widać Jasia /bis\nOd nowego dwora.\n\n5. Wyszła na góreczkę,\nTam żołnierze jadą.\n-Po moim Jasiuniu /bis\nKonika prowadzą.\n\n6. Prowadzą, prowadzą,\nŻałobą okryty,\nPonoć mój Jasiunio /bis\nNa wojnie zabity.\n\n7.- Nie płacz, Kasiu, nie płacz,\nNie żałuj tamtego.\nJedzie nas tu dwieście, /bis\nWybierz se jednego..\n\n8.-Niech tu i was będzie\nJak na morzu piany,\nNie ma i nie będzie /bis\nJak mój Jaś kochany.\n\n9. Niech tu i was będzie\nJak na drzewie liści,\nNie ma i nie będzie /bis\nJak mój Jasio pierwszy.\n\n10. Niech i tu was będzie\nJak w ogrodzie maku,\nNie ma i nie będzie /bis\nZ mego Jasia znaku.",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-zielonym-ogrodzie",
+        "tytul": "9. W zielonym ogrodzie",
+        "region": "Kielce",
+        "tekst": "1. W zielonym ogrodzie jeleń złamał nogę,\nTi, ra, ra, ra, ti, ra, ra, ra,\nNie kochałbym dziewczę, dalibóg nie mogę,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n2. Wisi jabłko, wisi, ono upaść musi,\nTi, ra, ra, ra, ti, ra, ra, ra,\nKto się w kim zakocha, ożenić się musi,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n3. Nie wszystkie jabłuszka na ziemię spadają,\nTi, ra, ra, ra, ti, ra, ra, ra,\nNie wszyscy się żenią, którzy się kochają,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n4.-Leci ptaszek, leci górą utajony,\nTi ra ra ra, ti ra ra ra,\nPowiedz mi, dziewczyno, przez com oddalony,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n5. Przez toś oddalony, taka jest przyczyna,\nTi, ra, ra, ra, ti, ra, ra, ra,\nTyś chłopiec majętny, ja biedna dziewczyna,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n6. Mam ja mająteczek, lecz go się nie lękam,\nTi, ra, ra, ra, ti, ra, ra, ra,\nJeśli chcesz, dziewczyno, zaraz z tobą klękam,\nTi, ra, ra, ra, ti, ra, ra, ra.\n\n7. Zaraz z tobą klękam, rączkę ci podaję,\nTi, ra, ra, ra, ti, ra, ra, ra,\nI biedna dziewczyna majątkiem się staje,\nTi, ra, ra, ra, ti, ra, ra, ra.",
+        "sprawdzone": false
+    },
+    {
+        "id": "w-zielonym-sadzie",
+        "tytul": "10. W zielonym sadzie",
+        "region": "Ogólne",
+        "tekst": "1. W zielonym sadzie za żywopłotem\nCodziennie Basię całował Krzyś. bis\nI nikt nie wiedział, nie wiedział o tym,\nBo ich osłaniał zielony liść. bis\n\n2. Z góry jabłonie, z boku porzeczki,\nZielone liście ze wszystkich stron. bis\nCo było w sadzie za żywopłotem,\nWiedziała tylko ona i on. bis\n\n3. Minęło lato, nadeszła jesień.\nZa żywopłotem posmutniał sad. bis\nI zobaczyli ich wtedy ludzie,\nBo wszystkie liście postrącał wiatr. bis\n\n4. Głośno się we wsi zrobiło o tym.\nZmartwiona chodzi Basia i Krzyś. bis\nNie całuj nigdy za żywopłotem,\nKiedy opadnie ostatni liść. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "wesola-bywala",
+        "tytul": "11. Wesoła bywała",
+        "region": "Podhale",
+        "tekst": "1. Wesoła bywała, nigdy nie płakała,\nPokielok sie w tobie, chłopce, nie kochała.\n\n2. Nie tobie jo, chłopce, drózke zalegała,\nŚpiywaniu twojemu, radak go słuchała.\n\n3. Nie chodź, chłopce, do nos ani nie wysiaduj,\nKiej (Jak) ci sie nie widzem, to mie nie obgaduj.",
+        "sprawdzone": false
+    },
+    {
+        "id": "wiem-ja-w-cieszynie",
+        "tytul": "12. Wiem ja w Cieszynie",
+        "region": "Cieszyn",
+        "tekst": "1. Wiem ja w Cieszynie jeden dom, /bis\nTam jo syneczka mego mom. /bis\n\n2. Rodzice mi go wzbraniają, /bis\nA przez to, że go nie znają,\nA przez to, że...",
+        "sprawdzone": false
+    },
+    {
+        "id": "furga-ptaszek-furga",
+        "tytul": "13. Furga ptaszek furga",
+        "region": "Cieszyn",
+        "tekst": "1. Furga ptaszek, furga\nPo lesie zielonym,\nA mnie, syneczku, tak smutno,\nŻeś jest oddalony. bis\n\n2. Ale ja poczekam\nNa moje kochanie,\nChociaż matula wzbraniają,\nOn mnie się dostanie. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "mamulko-moja",
+        "tytul": "14. Mamulko moja",
+        "region": "Cieszyn",
+        "tekst": "1. Mamulko moja,\nBoli mnie głowa,\nOdjechał mnie mój najmilszy, bis\nNie dał mi słowa.\n\n2. Nie dał mi płakać\nAni się smucić.\nObiecał mi za pół roczku\nNazad powrócić. bis\n\n3. Mamulko moja,\nTu są halerze.\nDajcież mi go namalować\nChoć na papierze. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "oj-dana-moja-dana",
+        "tytul": "15. Oj dana moja dana",
+        "region": "Rzeszów",
+        "tekst": "1. Oj, dana moja dana,\nNie wyjdę za pana,\nOj, jeno za takiego,\nJak ja jestem sama.\n\n2. Oj, w różowym kolorze\nWstążeczki furkoczą,\nOj, prędzej mi do siebie\nAntosia przytroczą.\nLa, la, la, la, la, la, la, la, la, la,\nLa, la, la, la, la, la.",
+        "sprawdzone": false
+    },
+    {
+        "id": "z-gory-jedz",
+        "tytul": "16. Z góry jedź",
+        "region": "Rzeszów",
+        "tekst": "1.-Z góry jedź, z góry jedź,\nA pod górę hamuj,\nMasz ładną dziewczynę,\nTo ją sobie szanuj.\n\n2. Z góry ja pojadę,\nHamował nie będę,\nMam ładną dziewczynę,\nSzanował ją będę.\n\n3. Z gromady do miasta\nJest szeroka droga,\nNie kocha mnie jedna,\nTo mnie kocha druga, hej",
+        "sprawdzone": false
+    },
+    {
+        "id": "pil-konis-wode-pil",
+        "tytul": "17. Pił koniś wodę pił",
+        "region": "Rzeszów",
+        "tekst": "1. Pił koniś wodę, pił,\nNóżką o ziemię bił,\nŻeby nie dziewczyna, żeby nie jedyna, bis\nByłbym się utopił.\nHej, hej, hej, hej.",
+        "sprawdzone": false
+    },
+    {
+        "id": "gdzies-byl-jasienku",
+        "tytul": "18. Gdzieś był Jasieńku",
+        "region": "Rzeszów",
+        "tekst": "1.- Gdzieś był, Jasieńku,\nGdzieś był do rana? bis\n- U dziewczyny, u jedynej.\nWołała sama.\n\n2. Hej, ty basisto,\nŹle ty basujesz. bis\nPostaw swoje basy w kącie,\nBo je popsujesz.\nHej, hej, hej!",
+        "sprawdzone": false
+    },
+    {
+        "id": "listecku-dabowy",
+        "tytul": "Listecku dąbowy",
+        "region": "Nowy Sącz",
+        "tekst": "1. Listecku dąbowy,\n[bis]\nNie spadaj do wody,\nI bedzie cie skoda.\n[/bis]\n\n2. Nie tak ciebie skoda,\n[bis]\nJak twojy urody.\nAleś jesce młody.\n[/bis]",
+        "sprawdzone": true
+    },
+    {
+        "id": "cy-widzis-dziewcyno",
+        "tytul": "Cy widzis dziewcyno",
+        "region": "Nowy Sącz",
+        "tekst": "1.- Cy widzis, dziewcyno,\nTą suchą topolą? \n[bis]\nJak łuna zakwitnie,\nWtedy bedzies moją.\n[/bis]\n\n2. Ino raz topole\nDziewcyna podlała,\n[bis]\nZaraz sie caluśko\nKwiatem łobsypała.\n[/bis]\n\n3. Cy widzis, dziewcyno,\nTen kamiyń za wodą?\n[bis]\nJak kamiyń popłynie,\nŁozenie sie z tobą.\n[/bis]\n\n4. Nie słysoł nik jesce\nŁo takiej nowinie,\n[bis]\nZeby gdzie pływały\nPo wodzie kamiynie\n[/bis]\n\n5. Nie spała dziewcyna,\nNie piła, nie jadła,\n[bis]\nŁod wielkiego zalu\nJak chustecka zbladła.\n[/bis]",
+        "sprawdzone": true
+    },
+    {
+        "id": "niy-mom-nic-niy-mom-nic",
+        "tytul": "21. Niy mom nic niy mom nic",
+        "region": "Nowy Sącz",
+        "tekst": "1. Niy mom nic, niy mom nic,\nWoda mi zabrała,\nIno mi dziewcyna bis\nNa brzegu łostała.\n\n2. Niy mom nic, niy mom nic\nI ło nic nie stoje,\nTylko to, co kochom, bis\nZeby było moje.\n\n3. Tyle sie uciese,\nCo jo se zaśpiywom, bis\nBo sie na tem świecie\nBiydy nauzywom.\n\n4. Biydy nauzywom,\nBoso sie nachodze bis\nI tak temu światu\nNigdy nie wygodze.",
+        "sprawdzone": false
+    },
+    {
+        "id": "wysla-chmurecka",
+        "tytul": "22. Wysła chmurecka",
+        "region": "Kraków",
+        "tekst": "1. Wysła chmurecka, dysc leje. /bis\nGdzie jo sie biedna podzieje? /bis\n\n2. Póde do lasu, do boru, /bis\nPod gałązecke jaworu. /bis\n\n3. I tam mnie dyscyk ominie. /bis\nI wiaterecek owinie. /bis\n\n4. A dobra jest moja mama, /bis\nBo mi robić nie kazała. bis/\n\n5. Mam jesce lepsego ojca, /bis 2x\nBo mi kazał iść do tańca. /bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "zeby-nie-te-gory",
+        "tytul": "23. Zeby nie te góry",
+        "region": "z Żywiecczyzny",
+        "tekst": "1. Zeby nie te góry, hej!\nI ta Romanecka,\nTobym jo se miała, hej! bis\nSwego kochanecka.",
+        "sprawdzone": false
+    },
+    {
+        "id": "zielony-mosteczek",
+        "tytul": "24. Zielony mosteczek",
+        "region": "Wielkopolska",
+        "tekst": "1. Zielony mosteczek ugina się, /bis\nTrawka na nim rośnie, nie sieka się. /bis\n\n2. Gdybym ja ten mostek harendował, /bis\nTobym se mosteczek wyrychtował. /bis\n\n3. Czerwone i białe róże sadził, /bis\nA ciebie, dziewczyno, odprowadził. /bis\n\n4. Odprowadziłbym cię aż do lasa, /bis\nA potem zawołał: hop, sa, sa, sa. /bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "zieluno-zasiala",
+        "tytul": "25. Zieluno zasiała",
+        "region": "Lublin",
+        "tekst": "1. Zieluno zasiała, niebiesko ji wzeszło,\nNie wi moja mama, nie wi moja mama,\nBez kogo mi tęskno. bis\n\n2. Tęskno mi jest, tęskno bez Jasieńka mego,\nBym dróżke wiedziała, bym dróżke wiedziała,\nPoszłabym do niego. bis\n\n3. Ale dróżki nie znam i pytać sie wstydze,\nTak bardzo mi tęskno, tak bardzo mi tęskno,\nGdy Jasia nie widze. bis",
+        "sprawdzone": false
+    },
+    {
+        "id": "ziolkam-ja-zasiala",
+        "tytul": "26. Ziółkam ja zasiała",
+        "region": "Sącz",
+        "tekst": "1. Ziółkam ja zasiała,\nZielono mi zeszło,\nSama nie wiem, moja mamo,\nCzemuż mi tak tęskno. bis\n\n2. Oj, tęskno mi, tęskno\nBez kochanka mego.\nTy wiesz dobrze - kogo. bis\n\n3. Ześlij mi go, ześlij,\nDo mojego domu,\nNiechże mi się rozweseli bis\nSerduszko ku niemu.",
+        "sprawdzone": false
+    },
+    {
+        "id": "bal-u-weteranow",
+        "tytul": "27. Bal u Weteranów",
+        "region": "Ogólne",
+        "tekst": "1. Dzisiaj bal u Weteranów.\nKażdy zna tych panów,\nBo tam co niedzieli\nJest zabawy wieli,\nA komitet za to bierzy\nCzterdzieści halerzy,\nBo si tak należy,\nTa joj, ta fest!\n\nRef.:\nA muzyczka, ino, ano, (tirli, tirli),\nA muzyczka rżnie,\nBo przy tej muzyczce\nGoście bawią się - wesoło.\nWszystko jedno, czy to męska,\nCzy to damska jest,\nByle tylko rżnęła\nFest a fest!\n\n2. A tam znowu jakiś frajer\nWielki piniądz traci,\nTrzy kolejki piwa\nPrzy bufecie płaci,\nTy do niego ani słowa,\nNaj ci Bóg zachowa,\nBo on z Łyczakowa\nJest, ta joj.\n\nRef.: A muzyczka...\n\n3. Pan Bazyli wielki galant,\nZa całe pińć centa\nKupił czekulady\nMańce na prezenta.\nManiuśka, moja Maniuśka,\nChodźże ze mną rwać jabłuszka.\nManiuśka, moja Maniuśka,\nChodź jabłuszka rwać.\nI on do niej tak powiada:\nNiech mu Mańka zjada,\nBo to czekulada\nJest, ta jest!\n\nRef.: A muzyczka...\n\n4. A tam w tyli pan Bazyli\nPrzeprasza na chwili,\nBo mu portki pękli,\nGdzieś na samym tyli.\nA że samo się nie chyci,\nTrza lecieć po nici,\nBo się gołe świci\nFest a fest.\n\nRef.: A muzyczka...\n\n5. A tam znowu jakaś szarża\nMocno się obraża:\nBo ja mam nagniotki,\nNajży pan uważa!\nJa ni bede mówił wieli\nTy cywilny cieli,\nTylko w mordy strzeli\nFest a fest.\n\nRef.: A muzyczka...\n\n6. O północy się zjawili\nJacyś dwaj cywili,\nMordy podrapane,\nWłosy jak badyli.\nNic nikomu nie mówili,\nTylko w mordy bili\nI bal zakończyli\nTa już, ta joj!\n\nRef.: A muzyczka...",
+        "sprawdzone": false
+    },
+    {
+        "id": "bando-bando",
+        "tytul": "28. Bando bando",
+        "region": "Ogólne",
+        "tekst": "1. Precz smutki, niech zginą,\nWspomnienia niechaj płyną.\nObsiądźmy ogień (stoły) wkoło\nZ piosenką wesołą.\nUśmiechnij się jasno,\nWnet wszystkie troski zgasną.\nPodajmy sobie ręce\nW piosence, w piosence.\nBo w naszej ferajnie przyjęte jest,\nZabawić się fajnie i śpiewać też.\nI zawsze mamy chęć na szał,\nByleby śpiew wesoło brzmiał.\n\nRef.: Bando, bando, rozstania nadszedł już czas.\nBando, bando, na zawsze złączyłaś nas.\nBando, bando, bez ciebie smutno i źle.\nPożegnania to nie dla nas, o nie!\nWkrótce znów spotkamy się.\n\n2. Na żal nas nie bierzcie,\nBo dosyć smutku w mieście.\nNiech żyje nasza banda,\nA reszta caramba!\nNam smutku nie trzeba,\nGdy w górze błękit nieba\nI gwiazdy z mgiełką siną\nNad głową nam płyną.\nBo w naszej ferajnie przyjęte jest,\nZabawić się fajnie i śpiewać też.\nBo w tym jest właśnie cała rzecz,\nBy wszystkie smutki poszły precz.\n\nRef.: Bando, bando...",
+        "sprawdzone": false
+    },
+    {
+        "id": "batory",
+        "tytul": "29. Batory",
+        "region": "Ogólne",
+        "tekst": "1. Batory\", statku jedyny,\nDokąd kierujesz swój rejs?\nMoże do portu, do Gdyni bis\nWycieczkowiczów chcesz wieźć? wieźć?\n\n2. Zatrzymaj ty, swój rejs na chwilę,\nZabierz ze sobą i mnie.\nPożegnam swoją rodzinę, bis\nRodzina pożegna mnie.\n\n3. A kiedy wejdę na pokład,\nZ Chicago pożegnam się.\nBędę wesoły, szczęśliwy, bis\nDo Gdyni zbliżając się.\n\n4. O Matko! Matko stęskniona,\nO tobie marzę i śnię,\nO mojej rodzinnej wiosce, bis\nGdzie mieszka kochanie me.\n\n5. Piękne jest miasto Chicago,\nMilion świateł tam lśni,\nLecz wolę ciebie, Warszawo, bis\nNawet w pochmurne dni.\n\n6. Dla ciebie dolary rzucę,\nRzucę wszystko, co mam.\nDo ciebie, kochana, wrócę, bis\nZnów dobrze będzie nam.",
+        "sprawdzone": false
+    },
+    {
+        "id": "cala-sala",
+        "tytul": "30. Cała sala",
+        "region": "Ogólne",
+        "tekst": "1. Był raz bal na sto par,\nPan wodzirej wprost szalał po sali,\nKoszyk - raz, kółko - dwa,\nA pod oknem samotnie bez pani\nSiedział pan, smętny pan,\nTaki, co to nie pije, nie pali,\nA tłum szalał, hiszpański walc\nCud ten wyprawił i wszyscy śpiewali go tak:\n\nRef.:\nCała sala śpiewa z nami,\nTańcząc walca, walczyka parami,\nNa tym balu nad balami,\nTakim, co się pamięta latami.\nGdzieś Hiszpania za górami,\nA tu zima, karnawał jest z nami,\nRaz się żyje, zatańczmy walczyka ten raz,\nHiszpański walczyk w sam raz!\n\n2. Więc ten pan, smętny pan,\nZdenerwował się wtedy okropnie.\nPojął, że właśnie on\nMoże życie przesiedzieć przy oknie.\nNagle wstał, ruszył w tan,\nWalc hiszpański mu dodał odwagi,\nA tłum szalał, hiszpański walc\nCud ten wyprawił i wszyscy śpiewali go tak:\n\nRef.: Cała sala...",
+        "sprawdzone": false
+    },
+    {
+        "id": "chachary",
+        "tytul": "31. Chachary",
+        "region": "Ogólne",
+        "tekst": "1. Starzy ludzie powiadali,\nŻe chachary wyzdychali.\nA chachary żyją i gorzałę piją,\nZ góry spoglądają, wszystko w nosie mają.\n\n2. Jedna baba drugiej babie\nWsadziła do nosa (d...) grabie.\nA chachary...\n\n3. Cztery konie zaprzęgają,\nGrabie z nosa (d...) wyciągają.\nA chachary...\n\n4. Jedna krzyczy, druga wrzeszczy,\nA grabisko w nosie (d...) trzeszczy.\nA chachary...\n\n5. Moja ciocia z Ciechocinka\nRobi siusiu co godzinka.\nA chachary...\n\n6. Co godzinka, co momencik,\nBo ma chory instrumencik.\nA chachary...\n\n7. Raz Krakowiak Krakowiance\nZrobił dziecko na słomiance.\nA chachary...\n\n8. Na słomiance, na ryżowej,\nŻeby dziecko było zdrowe.\nA chachary...\n\n9. Na słomiance, na pszenicznej,\nŻeby dziecko było śliczne.\nA chachary...\n\n10. Tylko margaryna mleczna\nPrzeciw ciąży jest skuteczna.\nA chachary...\n\n11. A jak nie chcesz prać pieluszki,\nKładź globulki między nóżki.\nA chachary...\n\n12. A mój dziadek był fryzjerem,\nGolił ludzi glancpapierem.\nA chachary...\n\n13. A mój wujek spod Sosnowca\nStrącił ręką odrzutowca.\nA chachary...\n\n14. Każdy rolnik postępowy\nSam zapładnia swoje krowy.\nA chachary...\n\n15. Każda krowa postępowa\nRolnikowi dać gotowa.\nA chachary...\n\n16. Niedaleko Biłgoraja\nPowiesił się chłop za jaja.\nA chachary...\n\n17. Powiesił się niefortunnie\nLewym jajem na południe.\nA chachary...\n\n18. Weszła Mańka na drabinę,\nWystawiła mandolinę.\nA chachary...\n\n19. Józek myślał, że to skrzypce\nI pociągnął ją po c...\nA chachary...\n\n20. Co się stało naszej Stefce?\nWczoraj dała, dzisiaj nie chce.\nA chachary...\n\n21. Wczoraj dała na drabinie,\nDzisiaj nie chce na pierzynie.\nA chachary...\n\n22. Jedna baba drugiej mówi,\nŻe nie lubi kuśki długiej.\nA chachary...\n\n23. A ta druga, na nią mruga,\nŻe najlepsza kuśka długa.\nA chachary...\n\n24. Rudy lisek tam pod lasem\nRąbał drzewo swym k...\nA chachary...\n\n25. Nagle wydał ostry dźwięk,\nBo napotkał w drzewie sęk.\nA chachary...",
+        "sprawdzone": false
+    },
+    {
+        "id": "chcialo-sie-zosi-jagodek",
+        "tytul": "32. Chciało się Zosi jagódek",
+        "region": "Ogólne",
+        "tekst": "1. Chciało się Zosi jagódek,\nKupić ich za co nie miała,\nJaś miał ich pełen ogródek,\nAle go prosić nie śmiała.\n\n2. Wnet sobie sposób znalazła,\nRankiem się z chatki wykradła,\nCicho przez płotek przelazła,\nWiśnie Jankowi wykradła.\n\n3. Poznał się Jasiek na szkodzie,\nWróble to pewnie zrobiły,\nPostawię stracha w ogrodzie,\nNie będą więcej psociły.\n\n4. Na tyczce, jak się należy,\nKapelusz pięknie osadził,\nNawieszał starej odzieży\nI stracha w sadku posadził.\n\n5. Zosia się stracha nie bała,\nSzczęśliwie płotek przebyła,\nZ nowej się sztuki naśmiała\nI nową szkodę zrobiła.\n\n6. Ale się Jasiek domyślił,\nCo to za ptaszek tak śmiały,\nNowe sidełka wymyślił\nI nieźle mu się udały.",
         "sprawdzone": false
     },
     {
