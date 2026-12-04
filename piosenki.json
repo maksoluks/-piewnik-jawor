@@ -1,5 +1,225 @@
 [
     {
+        "id": "zdrow-badz-krolu-anielski",
+        "tytul": "Zdrów bądź, królu anielski",
+        "region": "",
+        "sprawdzone": false,
+        "tekst": "[chl]\nZdrow bądź, krolu anjelski,\nK nam na świat w ciele przyszły,\nTyś zajiste Bog skryty,\nW święte czyste ciało wlity.\n[/chl]\n\n\n[dzi]\nZdrow bądź, Stworzycielu\nPanie wszego stworzenia,\nNarodziłś się w ucirpienia\nPrze zluda zawinienia.\n[/dzi]\n\nZdrow bądź, Panie, ot Panny\nJenżś się narodził za ny.\nZdrow bądź, Jesu Kryste, krolu,\nRacz przyjąć naszę chwałę.",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "za-kolede-dziekujemy",
+        "tytul": "Za kolędę dziękujemy",
+        "region": "",
+        "sprawdzone": false,
+        "tekst": "Wpisz tekst t1. Za kolędę dziękujemy, Szczęścia,\nzdrowia wam życzymy (winszujemy)\nNa ten Nowy Rok.\n\n2. Byście sobie długo żyli,\nZdrowi i szczęśliwi byli\nNa ten Nowy Rok.utaj...",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "wsrod-nocnej-ciszy",
+        "tytul": "Wśród nocnej ciszy",
+        "region": "",
+        "sprawdzone": false,
+        "tekst": "1. Wśród nocnej ciszy głos się rozchodzi:\nWstańcie, pasterze, Bóg się wam rodzi!\nCzym prędzej się wybierajcie,\nDo Betlejem pospieszajcie\nPrzywitać Pana.\n\n2. Poszli, znaleźli Dzieciątko w żłobie\nZ wszystkimi znaki danymi sobie.\nJako Bogu cześć Mu dali,\nA witając, zawołali\nZ wielkiej radości:\n\n3. Ach, witaj Zbawco, z dawna żądany,\nCztery tysiące lat wyglądany.\nNa Ciebie króle, prorocy\nCzekali, a Tyś tej nocy\n Nam się objawił.\n\n4. I my czekamy na Ciebie, Pana\nA skoro przyjdziesz na głos kapłana,\nPadniemy na twarz przed Tobą,\nWierząc, żeś jest pod osobą\nChleba i wina\n",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "w-grudniowe-noce",
+        "tytul": "W grudniowe noce",
+        "region": "",
+        "sprawdzone": false,
+        "tekst": "1. W grudniowe noce, w zimowe noce,\nDzieciątko Boże z zimna dygoce,\nIdzie przez pola pokryte szronem,\nWiatr Mu wydzwania piosnki znajome.\n\n\n[ref]\nHej kolęda, kolęda, hej kolędy to czas,\nKto ogrzeje rączęta? Kto schronienie Mu da ?\n[/ref]\n\n2. Tyle tych domów i okien tyle,\nMoże Go schronią choćby przez chwilę,\nMoże przygarną do serca - ludzie,\nMoże nakarmią, nim dalej pójdzie?\n\n[ref]\nHej kolęda, kolęda, hej kolędy to czas,\nKto ogrzeje rączęta? Kto schronienie Mu da ?\n[/ref]\n\n3. Świeczki się jarzą w świerkach zielonych,\nI złote gwiazdy wieńczą korony,\nBo zewsząd dzwoni kolęda święta,\nLecz o Nim, o Nim, nikt nie pamięta.\n\n[ref]\nHej kolęda, kolęda, hej kolędy to czas,\nKto ogrzeje rączęta? Kto schronienie Mu da ?\n\n[/ref]",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "w-gore-serca-i-czola",
+        "tytul": "W górę serca i czoła",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. W górę serca i czoła! Pieśń zabrzmiała wesoła\nI po Ziemi rozlega się całej.\nOto Jezus maleńki wpośród lichej stajenki\nZstąpił do nas z niebieskiej swej chwały.\n2. Radość bije w przestrzenie, czuje każde stworzenie,\nJaka dana mu z nieba pociecha;\nBowiem Boskie to Dziecię do każdego na świecie\nZ łona Matki się równie uśmiecha."
+    },
+    {
+        "id": "to-juz-pora-na-wigilie",
+        "tytul": "To już pora na wigilię",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. To już pora na Wigilię, to już czas,\nA tu jeszcze kogoś nie ma pośród nas.\nA tu jeszcze, a tu jeszcze ktoś ma przyjść,\nBo przy stole wolne miejsce czeka dziś.\n\nref.: Gwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł.\n\n2. Daj Mu światło, bo tak łatwo zmylić ślad,\nDaj nadzieję, kiedy w oczy wieje wiatr Strudzonemu,\nzmęczonemu pomóż iść.\nBo samotny nikt nie może zostać dziś.\n\nref.: Gwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł."
+    },
+    {
+        "id": "stary-rok-sie-konczy",
+        "tytul": "Stary rok się kończy",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Stary rok się kończy, nowy lepszy będzie.\nPrzyjdziem Panu śpiewać społem po kolędzie.\nWesoło śpiewajmy, Nowy Rok witajmy,\nHej, kolęda, kolęda.\n\n2. Panie gospodarzu, domowy szafarzu,\nNie bądź tak ospały, każ nam dać gorzały.\nA jak wypijemy, to podziękujemy,\n\n3. Pani gospodyni, domowa mistrzyni,\nOkaż swoją łaskę, każ nam dać kiełbaskę.\nA jak ją już zjemy, to podziękujemy,\nHej, kolęda, kolęda."
+    },
+    {
+        "id": "przybiezeli-do-betlejem",
+        "tytul": "Przybieżeli do Betlejem",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Przybieżeli do Betlejem pasterze,\nGrają skocznie Dzieciąteczku na lirze.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n\n2. Oddawali swe ukłony w pokorze,\nTobie z serca ochotnego, o Boże.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n\n3. Anioł Pański sam ogłosił te dziwy,\nKtórych oni nie słyszeli, jak żywi.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi."
+    },
+    {
+        "id": "pastuszkowie-bracia-mili",
+        "tytul": "Pastuszkowie bracia mili",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Pastuszkowie bracie mili\nGdzieście po ten czas chodzili.\nPoszliśmy hen ku dolinie,\ntam gdzie rwący potok płynie, paść owieczki.\n\n2. Anioł do was woła z nieba\nDo Betlejem iść wam trzeba.\nLedwośmy pozasypiali, jak tu una w oczy pali,\nco się dzieje?\n\n3. Wśród stajenki Bóg się rodzi,\nCo świat z grzechów oswobodzi.\nWięc zaprowadź nas do niego,\nzagramy mu krzesanego, na osłodę. \n\n4. A co żeście mu przynieśli,\nKiedyście do szopy weszli.\nDwa króliczki i wróbelka,\nco rozkosznie będzie świerkał mu nad żłobkiem.\n\n5. Pójdźmy wszyscy w imię Pańskie,\nOtworzą nam wrota rajskie.\nPrzez narodzenie Jezusa, będzie w niebie\nnasza dusza, królowała.\n"
+    },
+    {
+        "id": "lulajze-jezuniu",
+        "tytul": "Lulajże Jezuniu",
+        "region": "",
+        "sprawdzone": false,
+        "tekst": "1. Lulajże, Jezuniu, moja perełko,\nLulaj, ulubione me pieścidełko.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n2. Zamknijże znużone płaczem powieczki,\nUtulże zemdlone łkaniem usteczki.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n3. Cyt, cyt, cyt, niech zaśnie małe Dzieciątko,\nPatrzcie, jak Ono śpi to niemowlątko.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n4. Cyt, cyt, cyt, wszyscy się spać zabierajcie, Mojego Dzieciątka nie przebudzajcie.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "koleda-dla-nieobecnych",
+        "tytul": "Kolęda dla nieobecnych",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\n\nRef.: Przyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\n\n2. Daj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie"
+    },
+    {
+        "id": "jezusa-narodzonego",
+        "tytul": "Jezusa narodzonego",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Jezusa narodzonego wszyscy witajmy\nJezusa narodzonego wszyscy witajmy,\nJemu po kolędzie dary wzajem oddajmy.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\n\n2. Oddajmy za złoto wiarę, czyniąc wyznanie,\nZe to Bóg i Człowiek prawy leży na sianie.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\n\n3. Oddajmy też za kadzidło Panu nadzieję,\nZe Go będziem widzieć w niebie, mówiąc to śmiele.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu.\n\n4. Oddajmy za mirrę miłość, iż Go serdecznie\nNad wszystko kochamy, kochać będziemy wiecznie.\nOddajmy wesoło, skłaniajmy swe czoło,\nSkłaniajmy swe czoło Panu naszemu."
+    },
+    {
+        "id": "jezus-malusienki",
+        "tytul": "Jezus malusieńki",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Jezus malusieńki leży nagusieńki,\nPłacze z zimna, nie dała Mu Matula sukienki.\n\n2. Bo uboga była, rąbek z głowy zdjęła,\nW który Dziecię owinąwszy, siankiem Je okryła.\n\n3. Nie ma kolebeczki ani poduszeczki,\nWe żłobie Mu położyła siana pod główeczki."
+    },
+    {
+        "id": "gore-gwiazda-jezusowi",
+        "tytul": "Gore gwiazda Jezusowi",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Gore gwiazda Jezusowi w obłoku, w obloku,\nJózef z Panną asystują przy boku, przy boku.\n\nRef: Hejze, inó, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem.\n\n2. Już Maryja Jezuleńka powiła, powiła, Nam wesele \ni pociecha stąd miła, stąd miła.\n\nRef: Hejze, inó, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem"
+    },
+    {
+        "id": "gdy-sliczna-panna",
+        "tytul": "Gdy śliczna Panna",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Gdy śliczna Panna Syna kołysała,\nZ wielkim weselem tak Jemu śpiewała:\nLi li li li laj, moje Dzieciąteczko,\nLi li li li laj, śliczne Paniąteczko.\n\n2. Wszystko stworzenie, śpiewaj Panu swemu,\nPomóż radości wielkiej sercu memu.\nLi li li li laj, wielki Królewiczu,\nLi li li li laj, niebieski Dziedzicu."
+    },
+    {
+        "id": "dzisiaj-w-betlejem",
+        "tytul": "Dzisiaj w Betlejem",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Dzisiaj w Betlejem, dzisiaj w Betlejem wesoła nowina.\nŻe Panna czysta, że Panna czysta porodziła Syna.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n\n2. Maryja Panna, Maryja Panna Dzieciątko piastuje\nI Józef Stary, i Józef Stary\nOno pielęgnuje.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n\n3. Chociaż w stajence, chociaż w stajence Panna Syna rodzi,\nPrzecież On wkrótce, przecież\nOn wkrótce ludzi oswobodzi.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n"
+    },
+    {
+        "id": "do-szopy",
+        "tytul": "Do szopy",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Do szopy, hej, pasterze, do szopy, bo tam cud;\nSyn Boży w żłobie leży, by zbawić ludzki ród.\nref.: Śpiewajcie, aniołowie, pasterze grajcie Mu,\nKłaniajcie się, królowie, nie budźcie Go ze snu.\n\n2. Padnijmy na kolana, bo Dziecię to nasz Bóg;\nWitajmy swego Pana, wdzięczności złóżmy dług.\nref.: Śpiewajcie, aniołowie, pasterze grajcie Mu,\nKłaniajcie się, królowie, nie budźcie Go ze snu.\n"
+    },
+    {
+        "id": "cieszyny-sie-i-pod-niebiosy",
+        "tytul": "Cieszyny się i pod niebiosy",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "Cieszmy się i pod niebiosy\nwznośmy razem miłe głosy,\nBo wesoła dziś nowina:\nCzysta Panna rodzi Syna.\n\nRef.:\nBijcie w kotły, w trąby grajcie,\na Jezusa przywitajcie, nowo narodzonego.\n\n2. Złożyła Go na sianeczku,\nmiędzy bydlęty w żłóbeczku,\nAniołowie Go witają,\nchwałę z wysoka śpiewają:\n\n3. Pastuszkowie na znak dany,\nznalazłszy Pana nad pany,\nz pociechą serca witają,\nBogiem Go swoim wyznają.\n\n4. Trzej Królowie ode Wschodu\nz darami swego narodu\ndo Betlejem pośpieszają,\npokłon i dary Mu dają.\n\n5. I my Go te przywitajmy\ni wesoło zaśpiewajmy:\nwitaj, śliczne Niewiniątko,\nzesłane z nieba Dzieciątko.\n\n6. Tyś jest Synem Najwyższego,\nTyś Panem świata całego,\nprzez Twe święte Narodzenie\nodpuść grzechy, daj zbawienie."
+    },
+    {
+        "id": "cicha-noc",
+        "tytul": "Cicha noc",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1.Cicha noc, święta noc\nPokój niesie ludziom wszem,\nA u żłóbka Matka święta\nCzuwa sama, uśmiechnięta,\nNad Dzieciątka snem,\nNad Dzieciątka snem.\n\n2.Cicha noc, święta noc\nPastuszkowie od swych trzód\nBiegną wielce zadziwieni,\nZa anielskim głosem pieni,\nGdzie się spełnił cud,\nGdzie się spełnił cud.\n\n3.Cicha noc, święta noc\nNarodzony Boży Syn,\nPan wielkiego majestatu,\nNiesie dziś całemu światu\nOdkupienie win,\nOdkupienie win."
+    },
+    {
+        "id": "bracia-patrzcie-jeno",
+        "tytul": "Bracia, patrzcie jeno",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Bracia, patrzcie jeno, jak niebo goreje!\nZnać, że coś dziwnego w Betlejem się dzieje.\nRzućmy budy, watry, stada; Niechaj nimi Pan Bóg włada,\nA my do Betlejem, A my do Betlejem, do Betlejem\n\n\n2. Patrzcie, jak tam gwiazda światłem swoim miga,\nPewnie dla uczczenia Pana swego ściga.\nKrokiem śmiałym i wesołym śpieszmy i uderzmy czołem\nPrzed Panem w Betlejem, Przed Panem w Betlejem, przed Betlejem.\n\n3. Wszakże powiedziałem, że cuda ujrzymy:\nDziecię, Boga świata, w żłobie zobaczymy.\nPatrzcie, jak biednie okryte, W żłobie Panię znakomite\nW szopie przy Betlejem, W szopie przy Betlejem, przy Betlejem.\n\n4. Jak prorok powiedział: Panna zrodzi syna,\nDla ludu całego szczęśliwa nowina.\nNam zaś radość w tej tu chwili, Gdyśmy Pana zobaczyli\nW szopie przy Betlejem, W szopie przy Betlejem, przy Betlejem"
+    },
+    {
+        "id": "bog-sie-rodzi",
+        "tytul": "Bóg się rodzi",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Bóg się rodzi, moc truchleje\nPan niebiosów obnażony\nOgień krzepnie, blask ciemnieje\nMa granice - Nieskończony\nWzgardzony - okryty chwałą\nŚmiertelny król nad wiekami\nA Słowo Ciałem się stało\nI mieszkało między nami\n\n2.Cóż masz, niebo, nad ziemiany?\nBóg porzucił szczęście twoje\nWszedł między lud ukochany\nDzieląc z nim trudy i znoje\nNiemało cierpiał, niemało\nŻeśmy byli winni sami\nA Słowo Ciałem się stało\nI mieszkało między nami\n\n3.Podnieś rękę, boże Dziecię\nBłogosław ojczyznę miłą\nW dobrych radach, w dobrym bycie\nWspieraj jej siłę Swą siłą\nDom nasz i majętność całą\nI wszystkie wioski z miastami\nA Słowo Ciałem się stało\nI mieszkało między nami"
+    },
+    {
+        "id": "aniol-pasterzom-mowil",
+        "tytul": "Anioł pasterzom mówił",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Aniol pasterzom mówil: - Chrystus się nam (wam) narodzi!\nW Betlejem, nie bardzo podłym mieście,\nNarodził się w ubóstwie\nPan wszego stworzenia.\n\n2. Chcąc się dowiedzieć tego poselstwa wesołego,\nBieżeli do Betlejem skwapliwie,\nZnaleźli Dziecię w żłobie,\nMaryję z Józefem.\n\n3. Taki Pan chwały wielkiej unizyl się wysoki;\nPałacu wysokiego żadnego\nNie miał zbudowanego\nPan wszego stworzenia.\n\n4. Bogu bądź cześć i chwała, która by nie ustała\nJak Ojcu, tak i Jego Synowi,\nI Świętemu Duchowi,\nW Trójcy Jedynemu"
+    },
+    {
+        "id": "anieli-w-niebie-spiewaja",
+        "tytul": "Anieli w niebie śpiewają",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Anieli w niebie śpiewają,\nBogu cześć, chwalę oddają;\nWesele opowiadają,\nWszemu światu znać dawają.\nKolęda.\n\n2. Narodzil się nam Zbawiciel,\nWszego świata Odkupiciel.\nIzaijasz prorokowal,\nZe się z Panny narodzić miał.\nKolęda.\n\n3. W Betlejem, żydowskim mieście,\nTam się do niego pośpieszcie;\nLeży w żłobie łzy roniący\nZbawiciel nasz wszechmogący.\nKolęda.\n\n4. Wdzięczna to nowina była,\nPanna Syna porodziła\nŚpiewajmyż Mu nowe pienie\nZa to Jego narodzenie.\nKolęda."
+    },
+    {
+        "id": "ach-ubogi-zlobie",
+        "tytul": "Ach, ubogi żłobie",
+        "region": "Kolędy",
+        "sprawdzone": false,
+        "tekst": "1. Ach, ubogi żłobie,\nCóż ja widzę w tobie?\nDroższy widok niż ma niebo, \nW maleńkiej osobie.\n\n2. Zbawicielu drogi,\nTakżeś to ubogi!\nOpuścileś śliczne niebo,\nObrałeś barłogi.\n\n3. Czyżeś nie mógl Sobie\nW największej ozdobie\nObrać pałacu drogiego, \nNie w tym leżeć żłobie?"
+    },
+    {
+        "id": "koledy",
+        "tytul": "A wczora z wieczora",
+        "region": "Kolędy",
+        "sprawdzone": true,
+        "tekst": "1. A wczora z wieczora, a wczora z wieczora\nZ niebieskiego dwora, z niebieskiego dwora\n\n2. Przyszla nam nowina, przyszła nam nowina:\nPanna rodzi Syna, Panna rodzi Syna.\n\n3. Boga prawdziwego, Boga prawdziwego,\nNieogarnionego, nieogarnionego.\n\n4. Za wyrokiem Boskim, za wyrokiem Boskim\nW Betlejem żydowskim, w Betlejem żydowskim."
+    },
+    {
+        "id": "1-grabie",
+        "tytul": "1. Grabie",
+        "region": "Biłgoraj",
+        "sprawdzone": true,
+        "tekst": "1. Powiedz, że mi moja droga córuś,\nGdzie żeś wianek zgubiła.\nMamusiu moja na zielonej łące\nJak żem siano grabiła.\n\n2. A wiedziałaś moja droga córuś,\nŻe cie tam Janek czeka?\nTrza było sie od swojego Janka\nl odgrabiać z daleka."
+    },
+    {
+        "id": "kolo-mego-ogrodeczka",
+        "tytul": "Koło mego ogródeczka",
+        "region": "Ogólne",
+        "sprawdzone": true,
+        "tekst": "[bis]\n1. Koło mego ogródeczka\n[/bis]\n[bis]\nZakwitała jabłoneczka.\n[/bis]\n\n\n[bis]\n2. Bielusieńko zakwitała,\n[/bis]\n[bis]\nCzerwone jabłuszka miała.\n[/bis]\n\n\n[bis]\n3. A któż mi je będzie zrywał,\n[/bis]\n[bis]\nKiej mi się mój Jaś pogniewał?\n[/bis]\n\n\n[bis]\n4. Pogniewał się, nie wiem o co,\n[/bis]\n[bis]\nChodził do mnie, nie wiem po co.\n[/bis]\n\n\n[bis]\n5. Chodził do mnie całą wiosnę,\n[/bis]\n[bis]\nCzekał na mnie, aż urosnę.\n[/bis]\n\n\n[bis]\n6. Chodził do mnie całe lato,\n[/bis]\n[bis]\nDawałam mu buzi za to.\n[/bis]\n\n\n[bis]\n7. Chodził do mnie całą jesień,\n[/bis]\n[bis]\nDawałam mu jabłka w kieszeń.\n[/bis]\n\n\n[bis]\n8. Chodził do mnie jesień całą,\n[/bis]\n[bis]\nAż w zimie Jaśka nie stało.\n[/bis]\n\n\n[bis]\n9. Jak się gniewa, niech się gniewa,\n[/bis]\n[bis]\nTo mi Jantoś poobrywa.\n[/bis]"
+    },
+    {
+        "id": "kokoszka-jarzebata",
+        "tytul": "Kokoszka jarzębata",
+        "region": "Warmia",
+        "sprawdzone": true,
+        "tekst": "Kokoszka jarzębata, a kuku,\nI trochę przyczubata, a kuku.\n[bis]\n    Kokoszka jarzębata\n    I trochę przyczubata,\n    Kukury-, kukury-,kukuryku.\n[/bis]\n\n2. A kiedy przyjdzie wiosna, a kuku,\nBędzie się kokoszka niosła, a kuku.\n[bis]\nA kiedy przyjdzie wiosna,\nBędzie się kokoszka niosła,\nKukury-, kukury-, kukuryku.\n[/bis]\n\n3. A kiedy przyjdzie jesień, a kuku,\nTo będzie kurek pełna sień, a kuku.\n[bis]\nA kiedy przyjdzie jesień,\nTo bedzie kureczek pełna sień,\nKukury-, kukury-, kukuryku.\n[/bis]"
+    },
+    {
+        "id": "kicora-kicora",
+        "tytul": "Kicora, Kicora",
+        "region": "z Żywiecczyzny",
+        "sprawdzone": true,
+        "tekst": "1. Kicora, Kicora, pomykaj z wiecora,\n[bis]\nZeby pasterecki pozganiały z pola.\n[/bis]\n\n2. Kicora, Kicora, pomykaj z wiecora,\n[bis]\nPrzybliz-ze nom nocki, bo sie klejom łocki.\n[/bis]"
+    },
+    {
+        "id": "kawaliry",
+        "tytul": "Kawaliry",
+        "region": "Radzanów",
+        "sprawdzone": true,
+        "tekst": "1. Po cóześta, kawaliry, przyśli?\nO-jo-jo-joj do!\n[bis]\nMoja izba nie do wasyj myśli,\nO-jo-jo-joj do!\n[/bis]\n\n2. Moja izba z ciosanygo drzewa,\nO-jo-jo-joj do!\n[bis]\nNie takiego kawallira trzeba,\nO-jo-jo-joj do!\n[/bis]\n\n3. Oj, trzeba mi kawalira pana,\nO-jo-jo-joj do!\n[bis]\nNie takiego, jak ja jezdem sama,\nO-jo-jo-joj do!\n[/bis]\n\n4. Zebym za nim piechty nie chodziła,\nO-jo-jo-joj do!\n[bis]\nSześć par kuni karytą jeździła,\nO-jo-jo-joj do!\n[/bis]\n\n5. Zeby była karyta z oknamy!\nO-jo-jo-joj do!\nZeby były kunie pod pióramy!\nO-jo-jo-joj do!\n\n6.Chiba zebym ciebie pokochała,\nO-jo-jo-joj do!\n[bis]\nTobym piechty i boso biegała,\nO-jo-jo-joj do!\n[/bis]"
+    },
+    {
         "id": "oj-sama-sama",
         "tytul": "Oj, sama, sama",
         "region": "Biesiadne",
@@ -67,7 +287,16 @@
         "tytul": "Boli mnie noga",
         "region": "Wielkopolska",
         "tekst": "1. Boli mnie noga w biodrze,\nNie mogę chodzić dobrze,\n[bis]Ale tańcować mogę,\nZawiążę chustką nogę[/bis]\n\n[bis]Oj, dana, dana, dana,\nOj, dana, dana, dana[/bis]\n\n2. Chodź, dziewczę, potańcować,\nKażę tobie krowę dać.\n[bis] Nie chcę, nie chcę, nie mogę,\nJestem chora na nogę.[/bis] \n[bis] Oj, dana...[/bis]\n\n3. Chodź, dziewczę, potańcować,\nKażę tobie chłopca dać.\n[bis] Już chcę, już chcę, już mogę,\nJestem zdrowa na nogę.[/bis] \n[bis] Oj, dana...[/bis] ",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": false
+    },
+    {
+        "id": "karlik",
+        "tytul": "Karlik",
+        "region": "Ogólne",
+        "sprawdzone": true,
+        "tekst": "1. Karliku, Karliku, co ty niesiesz w koszyku?\nKarliku, Karliku, co w koszyku masz?\n- Mam gołąbków po parze, hej, po parze,,\nChodźcie, to wam pokażę, hej, hej, pokażę\n\n2. Karliku, Karliku, co tam chowasz w kąciku?\nKarliku, Karliku, co ty chowasz tam?\n- Mam tam pyrlik stalowy, hej, stalowy,\nDo roboty gotowy, hej, hej, gotowy.\n\n3. Karliku, Karliku, co ci po tym pyrliku?\nKarliku, Karliku, na co tobie on?\n- Jak nim klupnę o ścianę, hej, o ścianę,\nTonę węgla dostanę, hej, hej, dostanę.\n\n4. Karliku, Karliku, coś ty robił w Rybniku?\nKarliku, Karliku, coś ty robił tam?\n- Jam tam dziołchę całował, hej, całował,\nCałą nockę tańcował, hej, hej, tańcował."
     },
     {
         "id": "chlopaki-chlopaki",
@@ -87,7 +316,7 @@
         "id": "kochanie-kochanie",
         "tytul": "1. Kochanie, kochanie",
         "region": "Opoczno",
-        "tekst": "[chl]\n1. Kochanie, kochanie, w której ześ ty stronie?\n[bis]Okes serce moje /bis\nWe łzach nie utonie. [/bis]\n[/chl]\n\n\n[dzi]\n2. Serce nie utonie, ocko nie wypadnie,\n[/dzi]\n[chl]\n[bis]Za tobom, dziewcyno, /bis\nCo tańcujes ładnie. [/bis]\n[/chl]\n\n3. Serce, moje serce, wesołe być nie chce,\n[bis]Ino sie trzepoce /bis\nJak ryba w potoce. [/bis]\n\n4. Siwo gunska, siwo, popielate boki,\n[bis]Byłabym scyńśliwo, /bis \nZeby nie chłopoki. [/bis]\n\n5. Zeby nie chłopoki, nie te kusiciele,\n[bis]Byłabym scyńśliwo /bis\nJak w ogródku ziele. [/bis]\n\n6. Serce, moje serce, na strony sie dzieli,[bis]\nJedno strona płace, /bis\nDrugo sie weseli. [/bis]\n\n7. Jedno strona płace do kochanka swego,\n[bis]Drugo sie weseli /bis\nZ daleka od niego[/bis]\n\n8. Serce, moje serce, lezy na przyciesi,\n[bis]Kochanecki ni mum, /bis\nNikt me nie pociesy. [/bis]\n\n9. Kaminne serce mum, kaminne, kaminne,\n[bis]Do ciebie, dziewcyno, /bis \nNi moze być inne.[/bis]\n\n10. Skorołeś me, Boze, skorołeś, skorołeś,\n[bis]Miołym kochanecke, /bis\nTo mi jum zabrołeś. [/bis]\n\n11. Skorołeś, me Boze, skorołeś me marnie,\n[bis]Kogo jo nie kochum, /bis\nTyn sie do mnie garnie. [/bis]",
+        "tekst": "[chl]1. Kochanie, kochanie, w której ześ ty stronie?\n[bis]Okes serce moje /bis\nWe łzach nie utonie. [/bis]\n[/chl]\n\n\n[dzi]\n2. Serce nie utonie, ocko nie wypadnie,\n[/dzi]\n[chl]\n[bis]Za tobom, dziewcyno, /bis\nCo tańcujes ładnie. [/bis]\n[/chl]\n\n3. Serce, moje serce, wesołe być nie chce,\n[bis]Ino sie trzepoce /bis\nJak ryba w potoce. [/bis]\n\n4. Siwo gunska, siwo, popielate boki,\n[bis]Byłabym scyńśliwo, /bis \nZeby nie chłopoki. [/bis]\n\n5. Zeby nie chłopoki, nie te kusiciele,\n[bis]Byłabym scyńśliwo /bis\nJak w ogródku ziele. [/bis]\n\n6. Serce, moje serce, na strony sie dzieli,[bis]\nJedno strona płace, /bis\nDrugo sie weseli. [/bis]\n\n7. Jedno strona płace do kochanka swego,\n[bis]Drugo sie weseli /bis\nZ daleka od niego[/bis]\n\n8. Serce, moje serce, lezy na przyciesi,\n[bis]Kochanecki ni mum, /bis\nNikt me nie pociesy. [/bis]\n\n9. Kaminne serce mum, kaminne, kaminne,\n[bis]Do ciebie, dziewcyno, /bis \nNi moze być inne.[/bis]\n\n10. Skorołeś me, Boze, skorołeś, skorołeś,\n[bis]Miołym kochanecke, /bis\nTo mi jum zabrołeś. [/bis]\n\n11. Skorołeś, me Boze, skorołeś me marnie,\n[bis]Kogo jo nie kochum, /bis\nTyn sie do mnie garnie. [/bis]",
         "sprawdzone": true
     },
     {
@@ -101,21 +330,21 @@
         "id": "oj-moja-ty-marysiu",
         "tytul": "3. Oj, moja ty Marysiu",
         "region": "Opoczno",
-        "tekst": "[chl]\n1. Oj, moja ty Marysiu, moje ulubienie,\n[bis]Oj, cy me bedzies chciała i moje pierścienie? [/bis]\n[/chl]\n\n\n[dzi]\n2. Oj, chciałaby jo, chciała, ale nie takiego,\n[bis]A ładnego, zgrabnego, do kochania mego. [/bis]\n[/dzi]\n\n3. Oj, zeby to Opocno woda nie topiła,\n[bis]Oj, to by opocnianka we złocie chodziła. [/bis]",
+        "tekst": "[chl]1. Oj, moja ty Marysiu, moje ulubienie,\n[bis]Oj, cy me bedzies chciała i moje pierścienie? [/bis]\n[/chl]\n\n\n[dzi]\n2. Oj, chciałaby jo, chciała, ale nie takiego,\n[bis]A ładnego, zgrabnego, do kochania mego. [/bis]\n[/dzi]\n\n3. Oj, zeby to Opocno woda nie topiła,\n[bis]Oj, to by opocnianka we złocie chodziła. [/bis]",
         "sprawdzone": false
     },
     {
         "id": "opocynkie-jo-se-se-krotkie-kiece-nose",
         "tytul": "4. Opocyńkie jo se se krótkie kiece nose",
         "region": "Opoczno",
-        "tekst": "[dzi]\n[bis]1. Opocyńskie jo se krótkie kiece nose, [/bis] \n[bis]A chłopcy me wołajom, jo ich sie nie prose. [/bis]\n[/dzi]\n\n\n[chl]\n[bis]\n2. Salol kunik, saloł, podkówecki gubił,  \n[/bis]\n[bis]\nA jom piniunzki traciuł, bom dziewuchy lubił. \n[/bis]\n[/chl]",
+        "tekst": "[dzi][bis]1. Opocyńskie jo se krótkie kiece nose, [/bis] \n[bis]A chłopcy me wołajom, jo ich sie nie prose. [/bis]\n[/dzi]\n\n\n[chl]\n[bis]\n2. Salol kunik, saloł, podkówecki gubił,  \n[/bis]\n[bis]\nA jom piniunzki traciuł, bom dziewuchy lubił. \n[/bis]\n[/chl]",
         "sprawdzone": false
     },
     {
         "id": "grojta-muzykanty-z-opocynska-rowno",
         "tytul": "5. Grojta, muzykanty, z opocyńska równo",
         "region": "Opoczno",
-        "tekst": "[bis]\n1. Grojta, muzykanty, z opocyńska równo, \n[/bis]\n[bis]\nA wy sie, ludzie, patrzta, jak mi (jej) kiecka fruwo. \n[/bis]\n\n\n[chl]\n[bis]\n2. Kochołem sie w jedny, łuna me nie chciała. \n[/bis]\n[bis]\nAle jom los pokarał, bez chłopa ostała. \n[/bis]\n[/chl]\n\n3. Bodajze cie, Jasiu, tak to me sanujes,\nKochołeś tuja wola cemu obgadujes? \n\n4. Siedziołem se w krzokach, na wode patrzołem,\nA panny sie kumpały, jo wsystko widziołem. \n\n5. Chodzita, chłopoki, jak te woły w brónie, \nDziewuchy chcum tańcować, a dalijze pó nie. ",
+        "tekst": "[bis]1. Grojta, muzykanty, z opocyńska równo, \n[/bis]\n[bis]\nA wy sie, ludzie, patrzta, jak mi (jej) kiecka fruwo. \n[/bis]\n\n\n[chl]\n[bis]\n2. Kochołem sie w jedny, łuna me nie chciała. \n[/bis]\n[bis]\nAle jom los pokarał, bez chłopa ostała. \n[/bis]\n[/chl]\n\n3. Bodajze cie, Jasiu, tak to me sanujes,\nKochołeś tuja wola cemu obgadujes? \n\n4. Siedziołem se w krzokach, na wode patrzołem,\nA panny sie kumpały, jo wsystko widziołem. \n\n5. Chodzita, chłopoki, jak te woły w brónie, \nDziewuchy chcum tańcować, a dalijze pó nie. ",
         "sprawdzone": false
     },
     {
@@ -868,13 +1097,6 @@
         "sprawdzone": false
     },
     {
-        "id": "wyszlabym-za-dziada",
-        "tytul": "Wyszłabym za dziada",
-        "region": "Podlasie",
-        "tekst": "[bis]Już mi się doprawdy panieństwo sprzykrzyło,\nWyszłabym za dziada, żeby się trafiło.. [/bis]\n\n\n[bis]1. Myślisz ty, córuniu, że za chłopem dobrze,\nZa chłopem trza robić, aż się skóra podrze. [/bis]\n\n\n[bis]3.- Matulu, matulu, co wy to gadacie,\nWyście chłopa mieli, całą skórę macie. [/bis]",
-        "sprawdzone": false
-    },
-    {
         "id": "za-stodola",
         "tytul": "1. Za stodołą",
         "region": "Podlasie",
@@ -890,7 +1112,7 @@
     },
     {
         "id": "jezioro-jezioro",
-        "tytul": "13. Jezioro, jezioro",
+        "tytul": "3. Jezioro, jezioro",
         "region": "Podlasie",
         "tekst": "[dzi]1. Jezioro, jezioro, mętna woda w tobie,[/dzi]\nNadobna Kasieńko, gadają o tobie. \n\n[/dzi]2. Gadają, gadają - jest temu przyczyna, \nTyś chłopak majętny, jam biedna dziewczyna.[/dzi]\n\n3. Jam biedna dziewczyna, ubogo się noszę,\nA ciebie, Jasiuniu, za męża nie proszę. /bis\n\n4. Mająteczek zginie jak liść na kalinie,\n[bis]Uroda i honor przy biednej dziewczynie. [/bis]",
         "sprawdzone": false
@@ -945,39 +1167,56 @@
         "sprawdzone": false
     },
     {
+        "id": "wyszlabym-za-dziada",
+        "tytul": "Wyszłabym za dziada",
+        "region": "Podlasie",
+        "tekst": "[bis]Już mi się doprawdy panieństwo sprzykrzyło,\nWyszłabym za dziada, żeby się trafiło.. [/bis]\n\n\n[bis]1. Myślisz ty, córuniu, że za chłopem dobrze,\nZa chłopem trza robić, aż się skóra podrze. [/bis]\n\n\n[bis]3.- Matulu, matulu, co wy to gadacie,\nWyście chłopa mieli, całą skórę macie. [/bis]",
+        "sprawdzone": false
+    },
+    {
         "id": "wygnolem-konisie-na-rose",
         "tytul": "1. Wygnołem konisie na rose",
         "region": "Rzeszów",
         "tekst": "1. [bis][chl]Wygnołem konisie na rose, na rose, [/bis] \n[bis]Konie diabli wzieli, samo uzde niose. [/bis]\n\n\n[bis]2. Konisie, konisie, pogubiły mi sie. [/bis] \n[bis]Jak jo se pojade do swojej Marysie? [/bis][/chl]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "hejze-ino",
         "tytul": "2. Hejze, ino",
         "region": "Rzeszów",
         "tekst": "[chl]1. Hejze, ino, du, dana,\nKrótka na mnie sukmana,\nJesce krótse portecki,\nNie zechco mnie dziewecki.\n\n2. Hejze, ino, hopa, hyc,\nNie umiała chleba piyc,\nTylko jeden upiekła,\nDo kumory uciekła.[/chl]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "cerniuski-kapelus",
         "tytul": "3. Cerniuśki kapelus",
         "region": "Rzeszów",
         "tekst": "[chl]1.- Cerniuśki kapelus, piórek pelniusieńko,\nPatrzcie sie, dziewuchy, jak mi ładniusieńko.[/chl]\n\n\n[dzi]2. Oj, młyński kamień miele, a zarnówka łechce,\nLeń jesteś do roboty, to cie zadna nie chce.[/dzi]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "wolny",
         "tytul": "4. Wolny",
         "region": "Rzeszów",
         "tekst": "1. Wolnego mi grojcie,\nBom sie juz zmordowol,\n[bis]Bo sie mojej Kasi\nBucik rozsnurowoł. [/bis]\n\n3. Juzem sie ozenił,\nJuzem sie naciesył,\n[bis]Juzem kawalerke\nNa płocie zawiesił. [/bis]\n\n2. Wolnego mi grojcie,\nBom sie juz zadysoł,\n[bis]\nBo sie mojej Kasi\nBrzusek rozkołysoł. \n[/bis]\n\n4. Juzem sie ozenił,\nJuzem sie zaprzungnoł,\n[bis]\nJuz sie nie wyprzungne,\nAz nogi wyciungne.\n[/bis]\n\n5. Juzem sie ozenił\nNa wiek wieków, amen,\n[bis]\nJuzem sie utopił,\nJak we wodzie kamień.\n[/bis]\n\n6. Juzem sie ozenił,\nJuzem sie powiesił,\n[bis]\nNa tej subienicy,\nCo chodzi w spódnicy.\n[/bis]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "ktoryndy-ktoryndy",
         "tytul": "5. Któryndy, któryndy",
         "region": "Rzeszów",
         "tekst": "[bis]1. Któryndy, któryndy, droga na Porymby? [/bis] \n[bis]Bo mi porymbianka obiecała gymby. [/bis]\n\n\n[bis] 2. Obiecała gymby, obiecała pyska. [/bis] \n[bis]Któryndy, któryndy na Porymby ściyzka? [/bis]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": false
     },
     {
         "id": "nad-rzeszowska-jasiolka",
@@ -1103,28 +1342,36 @@
         "tytul": "1. Rada nierada",
         "region": "Wielkopolska",
         "tekst": "[bis][dzi]1. Rada nierada wyszła za dziada,[/dzi]\nTaka młoda dziewczyna.[/bis] \n[bis][dzi]Z dziada tylko szczere kości,\n(A u dziada same kości,) }\nZal mi, Boże, mej młodości.[/dzi]\nCo ja będę robiła? [/bis]\n\n\n[bis][dzi]2. Co bym ja zrobiła, to bym ja zrobiła,[/dzi]\nBylem dziada pozbyła.[/bis] \n[bis][dzi]Dam ja chłopcom dwa dukaty,\nNiech połamią dziadu gnaty,[/dzi]\nJa się będę bawiła. [/bis]\n\n3. Kupię sobie wózek, nałożę kamieni,\nBędę dziadem woziła.\nCiąg, ciąg, dziadzie, kiejś się podjął,\nNiech ja biedy nie mam z tobą,\nTaka młoda dziewczyna. } bis",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "jakem-jechal-od-mojej-kochanki",
         "tytul": "2. Jakem jechał od mojej kochanki",
         "region": "Wielkopolska",
         "tekst": "[bis][chl]1. Jakem jechał od swojej kochanki,\nOd swojej kochanki,\nŚwiecił miesiąc wysoko.[/bis] \n[bis]Ona stała, okienkiem patrzała, \nCzym ujechał daleko.[/bis][/chl]\n\n\n[bis]\n2. Ujechałem ze cztery staj lasu,\nZe cztery staj lasu,\nOna za mną wołała:\n[/bis]\n[bis]\n- A wróćże się, mój najmilszy Jasiu!\nCzymżem cię rozgniewała?\n[/bis]\n\n\n[bis]\n3. Oj, nie wrócę, Kasieńko, do ciebie,\nKasieńko, do ciebie\nI powiem ci, dlaczego.\n[/bis]\n[bis]\nJakem jechał przez twoje podwórko, \nWidziałem tam innego.\n[/bis]\n\n\n[bis]\n4. Jakem jechał przez twoje podwórko,\nPrzez twoje podwórko, \nStojał jawor zielony.\n[/bis]\n[bis]\nTyś łamała gałązkę innemu,\nA ja byłem zdradzony.\n[/bis]\n\n\n[bis]\n5. Ta gałązka to dla przyjaciela,\nTo dla przyjaciela,\nMój Jasieńku kochany,\n[/bis]\n[bis]\nA dla ciebie z tej mojej główeczki \nTen wianeczek ruciany.\n[/bis]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "marynia",
         "tytul": "3. Marynia",
         "region": "Wielkopolska",
         "tekst": "[chl]1. Maryniu, Maryniu, Staś jedzie. [/chl]\n[dzi] Do kogo, do kogo?[/dzi]\n[chl] - Do ciebie.[/chl]\n[dzi] A jaki?[/dzi]\n[chl]Cherlawy.[/chl]\n [dzi]Nie chcę go, nie chcę go, bo stary.[/dzi]\n\n\n[chl]\n2. Maryniu, Maryniu, Jaś jedzie.\n[/chl]\n[dzi]\n- Do kogo, do kogo? \n[/dzi]\n[chl]\n- Do ciebie.\n[/chl]\n[dzi]\n- A jaki\n[/dzi]\n[chl]\n- Bogaty \n[/chl]\n[dzi]\n- Niech wejdzie, niech wejdzie do chaty!\n[/dzi]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "ceglarz",
         "tytul": "4. Ceglarz",
         "region": "Wielkopolska",
         "tekst": "1. Tyś jest ceglarz, ja ceglarka,\n[chl]Ha, ha, ha, ha.[/chl]\nTy jesz z miski, a ja z garka.\n[chl]Ha, ha, ha, ha.[/chl]\n[bis]Oj, la, oj, la, la, oj, la, oj, la, la,\nOj, la, oj, la, la, oj, la, la, la.[/bis]",
-        "sprawdzone": true
+        "sprawdzone": true,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": true
     },
     {
         "id": "wiwat-bratu-memu",
@@ -1234,14 +1481,14 @@
     {
         "id": "w-zielonym-gaiku-jelen-wode-pije",
         "tytul": "W zielonym gaiku",
-        "region": "Warmii",
+        "region": "Warmia",
         "tekst": "[dzi]\n1. W zielonym gaiku jeleń wodę pije,\n[bis]\nDla ciebie, kochanie, dla ciebie ja żyję.\n[/bis]\n[/dzi]\n\n\n[chl]\n2. W zielonym gaiku ptaszęta śpiewają,\n[bis]\nNajlepsze dziewczęta, co buziaka dają.\n[/bis]\n[/chl]\n\n\n[dzi]\n3. Buzi bym ci dała, ale byś powiedział,\n[bis]\nA ja bym (ty byś) tak chciała, coby nikt nie wiedział.\n[/bis]\n[/dzi]\n\n\n[dzi]\n4. A jakbyś powiedział, tobym się wstydziła,\n[bis]\nŻeś ty mnie (Żem ja cię) całował, jam (tyś) się nie broniła.\n[/bis]\n[/dzi]",
         "sprawdzone": true
     },
     {
         "id": "w-zielonym-gaiku-ptaskowie-spiewaja",
         "tytul": "8. W zielonym gaiku ptaszkowie śpiewają",
-        "region": "Warmii",
+        "region": "Warmia",
         "tekst": "1. W zielonym gaiku\nPtaszkowie śpiewają.\nMojego Jasieńka /bis\nNa wojnę wołają.\n\n2. Siadaj, Jasiu, siadaj,\nKonik osiodłany.\nKomu mnie zostawiasz, /bis\nJasieńku kochany?\n\n3. Zostawiam ja ciebie\nPanu Bogu w niebie,\nA za roczek, za dwa /bis\nPowrócę do ciebie.\n\n4. Wyszło to już roczek,\nWyszło i półtora,\nA nie widać Jasia /bis\nOd nowego dwora.\n\n5. Wyszła na góreczkę,\nTam żołnierze jadą.\n-Po moim Jasiuniu /bis\nKonika prowadzą.\n\n6. Prowadzą, prowadzą,\nŻałobą okryty,\nPonoć mój Jasiunio /bis\nNa wojnie zabity.\n\n7.- Nie płacz, Kasiu, nie płacz,\nNie żałuj tamtego.\nJedzie nas tu dwieście, /bis\nWybierz se jednego..\n\n8.-Niech tu i was będzie\nJak na morzu piany,\nNie ma i nie będzie /bis\nJak mój Jaś kochany.\n\n9. Niech tu i was będzie\nJak na drzewie liści,\nNie ma i nie będzie /bis\nJak mój Jasio pierwszy.\n\n10. Niech i tu was będzie\nJak w ogrodzie maku,\nNie ma i nie będzie /bis\nZ mego Jasia znaku.",
         "sprawdzone": false
     },
