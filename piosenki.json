@@ -4,7 +4,7 @@
         "tytul": "1. To już pora na wigilię",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. To już pora na Wigilię, to już czas,\nA tu jeszcze kogoś nie ma pośród nas.\nA tu jeszcze, a tu jeszcze ktoś ma przyjść,\nBo przy stole wolne miejsce czeka dziś.\n\nref.: Gwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł.\n\n2. Daj Mu światło, bo tak łatwo zmylić ślad,\nDaj nadzieję, kiedy w oczy wieje wiatr Strudzonemu,\nzmęczonemu pomóż iść.\nBo samotny nikt nie może zostać dziś.\n\nref.: Gwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł.",
+        "tekst": "1. To już pora na Wigilię, to już czas,\nA tu jeszcze kogoś nie ma pośród nas.\nA tu jeszcze, a tu jeszcze ktoś ma przyjść,\nBo przy stole wolne miejsce czeka dziś.\n[ref]\nGwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł.\n[/ref]\n\n2. Daj Mu światło, bo tak łatwo zmylić ślad,\nDaj nadzieję, kiedy w oczy wieje wiatr Strudzonemu,\nzmęczonemu pomóż iść.\nBo samotny nikt nie może zostać dziś.\n\n[ref]\nGwiazdo Betlejemska, prowadź Go przez świat,\nŻeby razem z nami przy tym stole siadł.\nProwadź Go tu do nas z tych dalekich dróg,\nŻeby razem z nami kolędować mógł.\n[/ref]",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true
     },
@@ -45,7 +45,7 @@
         "tytul": "5. Dzisiaj w Betlejem",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. Dzisiaj w Betlejem, dzisiaj w Betlejem wesoła nowina.\nŻe Panna czysta, że Panna czysta porodziła Syna.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n\n2. Maryja Panna, Maryja Panna Dzieciątko piastuje\nI Józef Stary, i Józef Stary\nOno pielęgnuje.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n\n3. Chociaż w stajence, chociaż w stajence Panna Syna rodzi,\nPrzecież On wkrótce, przecież\nOn wkrótce ludzi oswobodzi.\n\nref.: Chrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n",
+        "tekst": "1. Dzisiaj w Betlejem, dzisiaj w Betlejem wesoła nowina.\nŻe Panna czysta, że Panna czysta porodziła Syna.\n\n[ref]\nChrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n[/ref]\n\n2. Maryja Panna, Maryja Panna Dzieciątko piastuje\nI Józef Stary, i Józef Stary\nOno pielęgnuje.\n\n[ref]\nChrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n[/ref]\n\n3. Chociaż w stajence, chociaż w stajence Panna Syna rodzi,\nPrzecież On wkrótce, przecież\nOn wkrótce ludzi oswobodzi.\n\n[ref]\nChrystus się rodzi, nas oswobodzi,\nAnieli grają, Króle witają, Pasterze śpiewają,\nbydlęta klękają, Cuda, cuda ogłaszają.\n\n[/ref]",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true,
         "audio": [
@@ -68,7 +68,7 @@
         "tytul": "6. Gore gwiazda Jezusowi",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. Gore gwiazda Jezusowi w obłoku, w obloku,\nJózef z Panną asystują przy boku, przy boku.\n\nRef: Hejze, inó, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem.\n\n2. Już Maryja Jezuleńka powiła, powiła, Nam wesele \ni pociecha stąd miła, stąd miła.\n\nRef: Hejze, inó, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem",
+        "tekst": "1. Gore gwiazda Jezusowi w obłoku, w obloku,\nJózef z Panną asystują przy boku, przy boku.\n\n[ref]\nHejze, ino, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem.\n[/ref]\n\n2. Już Maryja Jezuleńka powiła, powiła, Nam wesele \ni pociecha stąd miła, stąd miła.\n\n[ref]\nHejze, ino, dyny, dyna,\nNarodził się Bóg Dziecina w Betletjem, w Betlejem\n[/ref]",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true,
         "audio": [
@@ -144,7 +144,7 @@
         "tytul": "10. Lulajże Jezuniu",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. Lulajże, Jezuniu, moja perełko,\nLulaj, ulubione me pieścidełko.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n2. Zamknijże znużone płaczem powieczki,\nUtulże zemdlone łkaniem usteczki.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n3. Cyt, cyt, cyt, niech zaśnie małe Dzieciątko,\nPatrzcie, jak Ono śpi to niemowlątko.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n\n4. Cyt, cyt, cyt, wszyscy się spać zabierajcie, Mojego Dzieciątka nie przebudzajcie.\nref.: Lulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n",
+        "tekst": "1. Lulajże, Jezuniu, moja perełko,\nLulaj, ulubione me pieścidełko.\n[ref]\nLulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n[/ref]\n\n2. Zamknijże znużone płaczem powieczki,\nUtulże zemdlone łkaniem usteczki.\nLulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n[ref]\nLulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n[/ref]\n\n3. Cyt, cyt, cyt, niech zaśnie małe Dzieciątko,\nPatrzcie, jak Ono śpi to niemowlątko.\n[ref]\nLulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n[/ref]\n\n4. Cyt, cyt, cyt, wszyscy się spać zabierajcie, Mojego Dzieciątka nie przebudzajcie.\n[ref]\nLulajże, Jezuniu, lulajże, lulaj,\nA Ty Go, Matulu, w płaczu utulaj.\n[/ref]\n",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true,
         "audio": [
@@ -163,7 +163,7 @@
         "tytul": "11. Przybieżeli do Betlejem",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. Przybieżeli do Betlejem pasterze,\nGrają skocznie Dzieciąteczku na lirze.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n\n2. Oddawali swe ukłony w pokorze,\nTobie z serca ochotnego, o Boże.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n\n3. Anioł Pański sam ogłosił te dziwy,\nKtórych oni nie słyszeli, jak żywi.\n\nref.: Chwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.",
+        "tekst": "1. Przybieżeli do Betlejem pasterze,\nGrają skocznie Dzieciąteczku na lirze.\n\n[ref]\nChwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n[/ref]\n\n2. Oddawali swe ukłony w pokorze,\nTobie z serca ochotnego, o Boże.\n\n[ref]\nChwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n[/ref]\n\n3. Anioł Pański sam ogłosił te dziwy,\nKtórych oni nie słyszeli, jak żywi.\n\n[ref]\nChwała na wysokości,\nChwała na wysokości,\nA pokój na ziemi.\n[/ref]",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true,
         "audio": [
@@ -260,7 +260,7 @@
         "tytul": "16. Kolęda dla nieobecnych",
         "region": "",
         "sprawdzone": true,
-        "tekst": "1. A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\n\nRef.: Przyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\n\n2. Daj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie",
+        "tekst": "1. A nadzieja znów wstąpi w nas.\nNieobecnych pojawią się cienie.\nUwierzymy kolejny raz,\nW jeszcze jedno Boże Narodzenie.\nI choć przygasł świąteczny gwar,\nBo zabrakło znów czyjegoś głosu,\nPrzyjdź tu do nas i z nami trwaj,\nWbrew tak zwanej ironii losu.\n\n[ref]\nPrzyjdź na świat, by wyrównać rachunki strat,\nŻeby zająć wśród nas puste miejsce przy stole.\nJeszcze raz pozwól cieszyć się dzieckiem w nas,\nI zapomnieć, że są puste miejsca przy stole.\n[/ref]\n\n2. Daj nam wiarę, że to ma sens.\nŻe nie trzeba żałować przyjaciół.\nŻe gdziekolwiek są - dobrze im jest,\nBo są z nami choć w innej postaci.\nI przekonaj, że tak ma być,\nŻe po głosach tych wciąż drży powietrze.\nŻe odeszli po to by żyć,\nI tym razem będą żyć wiecznie",
         "kategoria": "Kolędy",
         "nastepnaStrzalka": true,
         "audio": [
@@ -294,10 +294,12 @@
     },
     {
         "id": "cieszyny-sie-i-pod-niebiosy",
-        "tytul": "Cieszyny się i pod niebiosy",
-        "region": "Kolędy",
+        "tytul": "Cieszymy się i pod niebiosy",
+        "region": "",
         "sprawdzone": false,
-        "tekst": "Cieszmy się i pod niebiosy\nwznośmy razem miłe głosy,\nBo wesoła dziś nowina:\nCzysta Panna rodzi Syna.\n\nRef.:\nBijcie w kotły, w trąby grajcie,\na Jezusa przywitajcie, nowo narodzonego.\n\n2. Złożyła Go na sianeczku,\nmiędzy bydlęty w żłóbeczku,\nAniołowie Go witają,\nchwałę z wysoka śpiewają:\n\n3. Pastuszkowie na znak dany,\nznalazłszy Pana nad pany,\nz pociechą serca witają,\nBogiem Go swoim wyznają.\n\n4. Trzej Królowie ode Wschodu\nz darami swego narodu\ndo Betlejem pośpieszają,\npokłon i dary Mu dają.\n\n5. I my Go te przywitajmy\ni wesoło zaśpiewajmy:\nwitaj, śliczne Niewiniątko,\nzesłane z nieba Dzieciątko.\n\n6. Tyś jest Synem Najwyższego,\nTyś Panem świata całego,\nprzez Twe święte Narodzenie\nodpuść grzechy, daj zbawienie."
+        "tekst": "Cieszmy się i pod niebiosy\nwznośmy razem miłe głosy,\nBo wesoła dziś nowina:\nCzysta Panna rodzi Syna.\n\n[ref]\nBijcie w kotły, w trąby grajcie,\na Jezusa przywitajcie, nowo narodzonego.\n[/ref]\n\n2. Złożyła Go na sianeczku,\nmiędzy bydlęty w żłóbeczku,\nAniołowie Go witają,\nchwałę z wysoka śpiewają:\n\n3. Pastuszkowie na znak dany,\nznalazłszy Pana nad pany,\nz pociechą serca witają,\nBogiem Go swoim wyznają.\n\n4. Trzej Królowie ode Wschodu\nz darami swego narodu\ndo Betlejem pośpieszają,\npokłon i dary Mu dają.\n\n5. I my Go te przywitajmy\ni wesoło zaśpiewajmy:\nwitaj, śliczne Niewiniątko,\nzesłane z nieba Dzieciątko.\n\n6. Tyś jest Synem Najwyższego,\nTyś Panem świata całego,\nprzez Twe święte Narodzenie\nodpuść grzechy, daj zbawienie.",
+        "kategoria": "Kolędy",
+        "nastepnaStrzalka": false
     },
     {
         "id": "cicha-noc",
@@ -550,22 +552,28 @@
         "id": "chocbym-ja-jezdzil",
         "tytul": "Choćbym ja jeździł",
         "region": "Ogólne",
-        "tekst": "1. Choćbym ja jeździł we dnie i w nocy,\nChoćbym wyjeździł koniowi oczy,\nJednak ty moją musisz być,\nWolę moją uczynić.\n\n[bis]Ref.:\nTra, la, la, la, tra, la, la, la, la,\nTra, la, la, la, tra, la, la, la, la[/bis]\n\n2. A ja się stanę drobną ptaszyną,\nBędę latała gęstą leszczyną,\nJednak ja twoją nie będę,\nWoli twojej nie spełnię.\n\nRef.: Tra, la, la, la...\n\n3. Oj, są tam ludzie, spiralne topory,\nCo wycinają lasy i bory,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\nRef.: Tra, la, la, la...\n\n4. A ja się stanę drobną rybeńką,\nBędę pływała czystą wodeńką,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\nRef.:\nTra, la, la, la...\n\n5. Oj, są tam ludzie, co mają sieci,\nDo których każda rybeńka wleci,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\nRef.:\nTra, la, la, la...\n\n6. A ja się stanę siwym kaczorem,\nBędę pływała cichym jeziorem,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\nRef.:\nTra, la, la, la...\n\n7. Oj, są tam ludzie, co strzelby mają,\nWszystkie kaczory wnet wystrzelają,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\nRef.: Tra, la, la, la...\n\n8. A ja się stanę gwiazdką na niebie,\nBędę świeciła ludziom w potrzebie,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\nRef.: Tra, la, la, la...\n\n9. Oj, dam ja, dam ja biedakom chleba,\nOni mi sproszą gwiazdeczkę z nieba,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\nRef.: Tra, la, la, la...\n\n\n[bis]Ref.:\nCyt, cyt, oj, jak źle! Przyjdź, Jasieńku, weżże mnie.\nCyt, cyt, weżże mnie, bez kochania bardzo źle.\nCyt, cyt, nie bądź zły, Jasiu, już otworzę ci,\nChociaż skrzypią drzwi i szczekają we wsi psy.\nHej, ha, wezmę cię, ojcu, matce skłonię się,\nHej, ha, dziewczyno, będziesz moją jedyną[/bis]\n\n[bis]Hej, ha, niewiele, będzie we wsi wesele,\nHej, ha, wesele - za trzy, cztery niedziele[/bis]\n\nHej, ha, raz, dwa, trzy, będzie rejwach w całej wsi.\nHej, ha, od ucha! Weselisko, uha, ha!\n\nWersja biesiadna\n3. Pierwsze dziecko śpi, drugie dziecko śpi,\nTrzecie dziecko śpi, czwarte dziecko śpi,\nPiąte dziecko śpi, szóste dziecko śpi,\nSódme dziecko śpi, ósme dziecko śpi.\n\nRef.: Cicho, dzieci, cicho śpijcie, bo tatusia obudzicie,\nA jak tatuś spać nie będzie, to dziewiąte dziecko będzie.\n\n",
-        "sprawdzone": false
+        "tekst": "1. Choćbym ja jeździł we dnie i w nocy,\nChoćbym wyjeździł koniowi oczy,\nJednak ty moją musisz być,\nWolę moją uczynić.\n\n[ref]\n[bis]\nTra, la, la, la, tra, la, la, la, la,\nTra, la, la, la, tra, la, la, la, la[/bis]\n[/ref]\n\n2. A ja się stanę drobną ptaszyną,\nBędę latała gęstą leszczyną,\nJednak ja twoją nie będę,\nWoli twojej nie spełnię.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n3. Oj, są tam ludzie, spiralne topory,\nCo wycinają lasy i bory,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n4. A ja się stanę drobną rybeńką,\nBędę pływała czystą wodeńką,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n5. Oj, są tam ludzie, co mają sieci,\nDo których każda rybeńka wleci,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n6. A ja się stanę siwym kaczorem,\nBędę pływała cichym jeziorem,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n7. Oj, są tam ludzie, co strzelby mają,\nWszystkie kaczory wnet wystrzelają,\nTak i ty moją musisz być,\nWolę moją uczynić.\n\n[ref]\nTra, la, la, la...\n[/ref]\n\n8. A ja się stanę gwiazdką na niebie,\nBędę świeciła ludziom w potrzebie,\nA jużci twoją nie będę,\nWoli twojej nie spełnię.\n\n[ref]\nRef.: Tra, la, la, la...\n[/ref]\n\n9. Oj, dam ja, dam ja biedakom chleba,\nOni mi sproszą gwiazdeczkę z nieba,\nTak i ty moją musisz być,\nWolę moją uczynić.\n[ref]\n\nRef.: Tra, la, la, la...\n[/ref]\n\n\n[bis]Ref.:\nCyt, cyt, oj, jak źle! Przyjdź, Jasieńku, weżże mnie.\nCyt, cyt, weżże mnie, bez kochania bardzo źle.\nCyt, cyt, nie bądź zły, Jasiu, już otworzę ci,\nChociaż skrzypią drzwi i szczekają we wsi psy.\nHej, ha, wezmę cię, ojcu, matce skłonię się,\nHej, ha, dziewczyno, będziesz moją jedyną[/bis]\n\n[bis]Hej, ha, niewiele, będzie we wsi wesele,\nHej, ha, wesele - za trzy, cztery niedziele[/bis]\n\nHej, ha, raz, dwa, trzy, będzie rejwach w całej wsi.\nHej, ha, od ucha! Weselisko, uha, ha!\n\nWersja biesiadna\n3. Pierwsze dziecko śpi, drugie dziecko śpi,\nTrzecie dziecko śpi, czwarte dziecko śpi,\nPiąte dziecko śpi, szóste dziecko śpi,\nSódme dziecko śpi, ósme dziecko śpi.\n\n[ref]\nCicho, dzieci, cicho śpijcie, bo tatusia obudzicie,\nA jak tatuś spać nie będzie, to dziewiąte dziecko będzie.\n[/ref]\n\n",
+        "sprawdzone": false,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": false
     },
     {
         "id": "czemu-ty-dziewczyno",
         "tytul": "Czemu ty, dziewczyno",
         "region": "Ogólne",
-        "tekst": "1.- Czemu ty, dziewczyno,\nPod jaworem stoisz?\nCzy cię słonko piecze,\nCzy się deszczu boisz?\n\nRef.:\nHej, dziś, dziś, graj, grajku,\nHej, dziś, dziś, od ucha,\nHej dziś, dziś, niech tańczy\nMoja dziewucha!\nKaśka, Maryśka,\nMałgośka, Franka,\n[bis] Niech tańczy, niech hula\n Do samego ranka[/bis]\n\n2. Ani ja się deszczu,\nAni słonka boję,\nNa miłego czekam,\nUnder jaworem stoję.\n\nRef.: Hej, dziś, dziś...\n\n3. Słonko mnie nie piecze,\nDeszczu się nie boję,\nNie mam ja chłopczyny,\nSmutne życie moje.\n\nRef.: Hej, dziś, dziś...",
-        "sprawdzone": false
+        "tekst": "1.- Czemu ty, dziewczyno,\nPod jaworem stoisz?\nCzy cię słonko piecze,\nCzy się deszczu boisz?\n\n[ref]\nHej, dziś, dziś, graj, grajku,\nHej, dziś, dziś, od ucha,\nHej dziś, dziś, niech tańczy\nMoja dziewucha!\nKaśka, Maryśka,\nMałgośka, Franka,\n[bis] Niech tańczy, niech hula\n Do samego ranka[/bis]\n[/ref]\n\n2. Ani ja się deszczu,\nAni słonka boję,\nNa miłego czekam,\nUnder jaworem stoję.\n\n[ref]\nRef.: Hej, dziś, dziś...\n[/ref]\n\n3. Słonko mnie nie piecze,\nDeszczu się nie boję,\nNie mam ja chłopczyny,\nSmutne życie moje.\n\n[ref]\nRef.: Hej, dziś, dziś...\n[/ref]",
+        "sprawdzone": false,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": false
     },
     {
         "id": "czemus-jasienku-mily",
         "tytul": "Czemuś, Jasieńku miły (Polka lubelska)",
         "region": "Lublin",
         "tekst": "1.-Czemuś, Jasieńku miły, taki dzisiaj markotny?\nCzy to, że orzesz poleczko, poleczko?\nA zaś w tańcu, kochanie, (w kochaniu) takiś zawsze obrotny,\nChociaż przygrzewa słoneczko, słoneczko!\n\n[bis]Ref.: Oj, da, dana, oj, da, oj, da,\nOj, da, dana, oj, da, da[/bis]\n\n2. Cóż ci, żem jest markotny, cóż ci, żem jest obrotny,\nKiej mi nie sprzyjasz, dziewczyno, jedyno.\nGdybyś mi wierną była, w pole ze mną chodziła,\nKochałbym ciebie na pewno (jedyną), dziewczyno.\n\nRef.: Oj, da, dana...\n\n3. Jak to, Jasiu kochanie, mówisz, że mnie miłujesz,\nA z inną chodzisz wieczorem pod borem?\nBardzo, bardzo nieładnie, do dwóch się wraz zalecać,\nA z trzecią chodzić (zmawiać) wieczorem pod borem.\n\nRef.:\nOj, da, dana...\n\n[bis]Kaśka, Maryśka,\nMałgośka, Franka,\nNiech tańczy, niech hula\nDo samego ranka[/bis] ",
-        "sprawdzone": false
+        "sprawdzone": false,
+        "kategoria": "Tańce",
+        "nastepnaStrzalka": false
     },
     {
         "id": "czerwieniuskie-liczka",
@@ -2051,7 +2059,11 @@
         "nastepnaStrzalka": false,
         "audio": [
             {
-                "glos": "Całość",
+                "glos": "Chłopaki",
+                "plik": "hava-lawida.mp3"
+            },
+            {
+                "glos": "Dziewczyny",
                 "plik": "hava-nagila.mp3"
             }
         ],
