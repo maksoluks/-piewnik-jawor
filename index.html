@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Śpiewnik</title>
+    <link rel="icon" type="image/png" href="jawor.png">
+    <link rel="apple-touch-icon" href="jawor.png">
     <style>
         body {
             background-color: #121212;
@@ -95,13 +97,18 @@
             color: #1db954;
         }
 
-        /* PASEK AKTYWNEGO FILTRA Z POWROTEM I SERDUSZKIEM */
+        /* PASEK NAD LISTĄ PIOSENEK */
         .results-toolbar {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 10px;
+            margin: 14px 0 10px 0;
             padding: 2px 4px;
+        }
+        .list-heading-label {
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
         }
         .btn-back-home {
             background: none;
@@ -185,33 +192,19 @@
             line-height: 1;
         }
 
-        /* KOMPAKTOWE KAFELKI UTWORÓW */
+        /* KAFELKI UTWORÓW */
         .song-card {
             background: #181818;
-            padding: 11px 14px;
+            padding: 15px;
             border-radius: 8px;
-            margin-bottom: 7px;
+            margin-bottom: 10px;
             cursor: pointer;
             transition: background 0.2s;
         }
         .song-card:hover { background: #282828; }
-        .song-card-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 8px;
-        }
-        .song-title { font-weight: bold; font-size: 16px; color: #fff; }
-        .song-badge {
-            font-size: 10px;
-            color: #1db954;
-            text-transform: uppercase;
-            font-weight: bold;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
+        .song-title { font-weight: bold; font-size: 18px; color: #fff; }
         .song-region { font-size: 12px; color: #1db954; margin-top: 5px; text-transform: uppercase; font-weight: bold; }
-        .song-snippet { font-size: 13px; color: #9e9e9e; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .song-snippet { font-size: 14px; color: #b3b3b3; margin-top: 5px; }
 
         /* Widoki */
         .view { display: none; }
@@ -239,6 +232,76 @@
         .next-song-label { display: block; font-size: 11px; text-transform: uppercase; color: #1db954; font-weight: bold; letter-spacing: 0.5px; }
         .next-song-title { display: block; font-size: 16px; font-weight: bold; margin-top: 2px; }
         .next-song-arrow { font-size: 22px; color: #1db954; font-weight: bold; padding-left: 12px; }
+
+        /* KAFELKI WERSJI AUDIO + UKRYTY ODTWARZACZ DO KLIKNIĘCIA */
+        .audio-section-card {
+            margin-top: 14px;
+            padding: 14px;
+            background: #181818;
+            border: 1px solid #282828;
+            border-radius: 10px;
+        }
+        .audio-section-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #1db954;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .audio-tiles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+            gap: 8px;
+        }
+        .audio-tile-btn {
+            background: #242424;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: #ffffff;
+            padding: 11px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background 0.2s, border-color 0.2s, color 0.2s;
+        }
+        .audio-tile-btn:hover { background: #303030; }
+        .audio-tile-btn.active {
+            background: #1d2e23;
+            border-color: #1db954;
+            color: #1db954;
+        }
+        .audio-player-drawer {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #282828;
+        }
+        .audio-player-drawer.visible {
+            display: block;
+        }
+        .audio-now-playing {
+            font-size: 12px;
+            color: #b3b3b3;
+            margin-bottom: 6px;
+        }
+        .audio-player-drawer audio {
+            width: 100%;
+            height: 40px;
+            display: block;
+            color-scheme: dark;
+        }
+        .audio-error-msg {
+            display: none;
+            font-size: 12px;
+            color: #ff9800;
+            margin-top: 6px;
+        }
 
         /* STYLE KLAMER PO PRAWEJ (BIS, CHŁ, DZI) */
         .bis-block, .chl-block, .dzi-block {
@@ -326,7 +389,7 @@
         <!-- WYSZUKIWARKA + FILTRY OBOK SIEBIE -->
         <div class="search-filter-bar">
             <div class="search-input-wrap">
-                <input type="text" id="search" class="search-box" placeholder="Szukaj..." oninput="obslugaWyszukiwania()" onfocus="wlaczTrybWyszukiwania()">
+                <input type="text" id="search" class="search-box" placeholder="Szukaj..." oninput="obslugaWyszukiwania()">
                 <button id="clear-search" class="clear-search-btn" onclick="wyczyscSzukanie()" title="Wyczyść">✕</button>
             </div>
 
@@ -348,19 +411,25 @@
             </div>
         </div>
 
-        <!-- DYNAMICZNY WIDOK DASHBOARDU -->
+        <!-- SEKCJE DASHBOARDU (WIDOCZNE GDY BRAK AKTYWNEGO FILTRA / SZUKANIA) -->
         <div id="dashboard-view">
-            <div class="section-title">Ostatnio oglądane</div>
-            <div class="grid-categories" id="recent-box"></div>
+            <div id="recent-section" style="display: none;">
+                <div class="section-title">Ostatnio oglądane</div>
+                <div class="grid-categories" id="recent-box"></div>
+            </div>
 
-            <div class="section-title">Polubione kategorie</div>
-            <div class="grid-categories" id="liked-box"></div>
+            <div id="liked-section" style="display: none;">
+                <div class="section-title">Polubione kategorie</div>
+                <div class="grid-categories" id="liked-box"></div>
+            </div>
         </div>
 
-        <!-- DYNAMICZNY WIDOK WYSZUKIWANIA / LISTY -->
-        <div id="search-results-view" style="display: none;">
+        <!-- LISTA PIOSENEK (ZAWSZE WIDOCZNA) -->
+        <div id="search-results-view">
             <div class="results-toolbar">
-                <button class="btn-back-home" onclick="wrocDoDashboardu()">← Ekran główny</button>
+                <div id="toolbar-left">
+                    <span class="list-heading-label">Wszystkie piosenki</span>
+                </div>
                 <div class="results-meta-right">
                     <span id="results-count"></span>
                     <button id="btn-like-active-filter" class="btn-like-filter" style="display: none;" onclick="polubAktywnyFiltr()">♥ Polub</button>
@@ -377,6 +446,7 @@
         <div id="song-meta" class="song-region"></div>
         <div id="song-lyrics" class="lyrics"></div>
         <div id="next-song-container"></div>
+        <div id="song-audio-container"></div>
     </div>
 
     <div class="footer-author">Autor: Maksymilian</div>
@@ -389,6 +459,11 @@
     let wybranyRegion = "Wszystkie";
     let ostatnieKategorie = [];
     let polubioneKategorie = [];
+    let aktualnieGranyIndexAudio = null;
+
+    function maPodkategorie(kat) {
+        return kat === "Tańce" || kat === "Zagraniczne";
+    }
 
     function pobierzKategoriePiosenki(p) {
         if (p.kategoria && KATEGORIE_GLOWNE.includes(p.kategoria)) return p.kategoria;
@@ -396,18 +471,71 @@
         return "Tańce";
     }
 
-    function pobierzRegionPiosenki(p) {
+    function pobierzPodkategoriePiosenki(p) {
         const kat = pobierzKategoriePiosenki(p);
-        if (kat !== "Tańce") return "";
+        if (!maPodkategorie(kat)) return "";
         if (p.region && !KATEGORIE_GLOWNE.includes(p.region) && p.region !== "Wszystkie") {
             return p.region;
         }
         return "";
     }
 
+    function pobierzWersjeAudio(p) {
+        if (Array.isArray(p.audio)) return p.audio;
+        if (p.maAudio) {
+            const plik = (p.plikAudio && p.plikAudio.trim() !== "") ? p.plikAudio.trim() : `${p.id}.mp3`;
+            return [{ glos: "Całość", plik }];
+        }
+        return [];
+    }
+
+    function zatrzymajOdtwarzanieAudio() {
+        const aktywneAudio = document.getElementById('main-song-audio');
+        if (aktywneAudio) {
+            aktywneAudio.pause();
+            aktywneAudio.currentTime = 0;
+        }
+        aktualnieGranyIndexAudio = null;
+    }
+
+    function wybierzKafelekAudio(btn) {
+        const idx = Number(btn.dataset.idx);
+        const glos = btn.dataset.glos;
+        const plik = btn.dataset.plik;
+
+        const drawer = document.getElementById('audio-player-drawer');
+        const player = document.getElementById('main-song-audio');
+        const label = document.getElementById('audio-now-playing');
+        const errBox = document.getElementById('audio-error-msg');
+        const kafelki = document.querySelectorAll('.audio-tile-btn');
+
+        if (aktualnieGranyIndexAudio === idx && drawer.classList.contains('visible')) {
+            if (player.paused) {
+                player.play().catch(() => {});
+            } else {
+                player.pause();
+            }
+            return;
+        }
+
+        aktualnieGranyIndexAudio = idx;
+        kafelki.forEach((b, i) => b.classList.toggle('active', i === idx));
+
+        errBox.style.display = 'none';
+        label.textContent = `Odtwarzanie: ${glos}`;
+        drawer.classList.add('visible');
+
+        const sciezka = (plik.startsWith('http://') || plik.startsWith('https://') || plik.startsWith('audio/'))
+            ? encodeURI(plik)
+            : encodeURI(`audio/${plik}`);
+
+        player.src = sciezka;
+        player.play().catch(() => {});
+    }
+
     function zbudujKluczKategorii(kat, reg) {
-        if (kat === "Tańce" && reg && reg !== "Wszystkie") {
-            return `Tańce|${reg}`;
+        if (maPodkategorie(kat) && reg && reg !== "Wszystkie") {
+            return `${kat}|${reg}`;
         }
         return kat;
     }
@@ -421,7 +549,6 @@
         if (KATEGORIE_GLOWNE.includes(klucz)) {
             return { kategoria: klucz, region: "Wszystkie", etykieta: klucz, podtytul: "" };
         }
-        // Kompatybilność wsteczna ze starymi zapisami samych regionów w localStorage
         return { kategoria: "Tańce", region: klucz, etykieta: klucz, podtytul: "Tańce" };
     }
 
@@ -436,7 +563,7 @@
             ostatnieKategorie = JSON.parse(localStorage.getItem('ostatnieKategorie')) || [];
             polubioneKategorie = JSON.parse(localStorage.getItem('polubioneKategorie')) || [];
 
-            generujOpcjeRegionow();
+            generujOpcjePodkategorii();
             synchronizujKontrolkiFiltrow();
             renderDashboard();
             renderPiosenki();
@@ -471,21 +598,26 @@
             .trim();
     }
 
-    function generujOpcjeRegionow() {
+    function generujOpcjePodkategorii() {
         const selectRegion = document.getElementById('select-region');
-        const unikalneRegiony = new Set();
+        if (!maPodkategorie(wybranaKategoria)) {
+            selectRegion.innerHTML = `<option value="Wszystkie">Wszystkie</option>`;
+            return;
+        }
 
+        const unikalne = new Set();
         bazyPiosenek.forEach(p => {
-            if (pobierzKategoriePiosenki(p) === "Tańce") {
-                const reg = pobierzRegionPiosenki(p);
-                if (reg) unikalneRegiony.add(reg);
+            if (pobierzKategoriePiosenki(p) === wybranaKategoria) {
+                const sub = pobierzPodkategoriePiosenki(p);
+                if (sub) unikalne.add(sub);
             }
         });
 
-        const posortowane = Array.from(unikalneRegiony).sort((a, b) => a.localeCompare(b, 'pl'));
-        let html = `<option value="Wszystkie">Wszystkie regiony</option>`;
-        posortowane.forEach(reg => {
-            html += `<option value="${reg}">${reg}</option>`;
+        const posortowane = Array.from(unikalne).sort((a, b) => a.localeCompare(b, 'pl'));
+        const domyslnaEtykieta = (wybranaKategoria === "Tańce") ? "Wszystkie regiony" : "Wszystkie kraje";
+        let html = `<option value="Wszystkie">${domyslnaEtykieta}</option>`;
+        posortowane.forEach(sub => {
+            html += `<option value="${sub}">${sub}</option>`;
         });
         selectRegion.innerHTML = html;
 
@@ -502,7 +634,8 @@
         selKat.value = wybranaKategoria;
         selKat.classList.toggle('active-filter', wybranaKategoria !== "Wszystkie");
 
-        if (wybranaKategoria === "Tańce") {
+        if (maPodkategorie(wybranaKategoria)) {
+            generujOpcjePodkategorii();
             selReg.style.display = 'block';
             selReg.value = wybranyRegion;
             selReg.classList.toggle('active-filter', wybranyRegion !== "Wszystkie");
@@ -514,14 +647,12 @@
 
     function zmianaKategoriiFiltra() {
         wybranaKategoria = document.getElementById('select-kategoria').value;
-        if (wybranaKategoria !== "Tańce") {
-            wybranyRegion = "Wszystkie";
-        }
+        wybranyRegion = "Wszystkie";
         localStorage.setItem('wybranaKategoria', wybranaKategoria);
         localStorage.setItem('wybranyRegion', wybranyRegion);
 
         synchronizujKontrolkiFiltrow();
-        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem(wybranaKategoria !== "Wszystkie");
+        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem();
         renderPiosenki();
     }
 
@@ -530,7 +661,7 @@
         localStorage.setItem('wybranyRegion', wybranyRegion);
 
         synchronizujKontrolkiFiltrow();
-        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem(true);
+        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem();
         renderPiosenki();
     }
 
@@ -568,8 +699,8 @@
 
     function dodajDoOstatnich(piosenka) {
         const kat = pobierzKategoriePiosenki(piosenka);
-        const reg = pobierzRegionPiosenki(piosenka);
-        const klucz = zbudujKluczKategorii(kat, reg);
+        const sub = pobierzPodkategoriePiosenki(piosenka);
+        const klucz = zbudujKluczKategorii(kat, sub);
         if (!klucz || klucz === "Wszystkie") return;
 
         ostatnieKategorie = ostatnieKategorie.filter(item => item !== klucz);
@@ -581,23 +712,27 @@
     }
 
     function renderDashboard() {
+        const recentSection = document.getElementById('recent-section');
+        const likedSection = document.getElementById('liked-section');
         const recentBox = document.getElementById('recent-box');
         const likedBox = document.getElementById('liked-box');
 
         recentBox.innerHTML = '';
         if (ostatnieKategorie.length === 0) {
-            recentBox.innerHTML = '<p style="color: #535353; font-size: 13px; grid-column: span 2; margin: 0;">Tutaj pojawią się ostatnio przeglądane kategorie.</p>';
+            recentSection.style.display = 'none';
         } else {
+            recentSection.style.display = 'block';
             ostatnieKategorie.forEach(klucz => {
                 const info = parsujKluczKategorii(klucz);
                 const czyPolubiona = polubioneKategorie.includes(klucz) ? 'liked' : '';
+                const bezpKlucz = klucz.replace(/'/g, "\\'");
                 recentBox.innerHTML += `
-                    <div class="category-card" onclick="wybierzKategorieZDashboardu('${klucz}')">
+                    <div class="category-card" onclick="wybierzKategorieZDashboardu('${bezpKlucz}')">
                         <div class="category-text-wrap">
                             <span class="category-name">${info.etykieta}</span>
                             ${info.podtytul ? `<span class="category-sub">${info.podtytul}</span>` : ''}
                         </div>
-                        <button class="btn-heart ${czyPolubiona}" onclick="przelaczPolubienieKategorii(event, '${klucz}')">♥</button>
+                        <button class="btn-heart ${czyPolubiona}" onclick="przelaczPolubienieKategorii(event, '${bezpKlucz}')">♥</button>
                     </div>
                 `;
             });
@@ -605,17 +740,19 @@
 
         likedBox.innerHTML = '';
         if (polubioneKategorie.length === 0) {
-            likedBox.innerHTML = '<p style="color: #535353; font-size: 13px; grid-column: span 2; margin: 0;">Kliknij ♥ przy kategorii, aby ją tu dodać.</p>';
+            likedSection.style.display = 'none';
         } else {
+            likedSection.style.display = 'block';
             polubioneKategorie.forEach(klucz => {
                 const info = parsujKluczKategorii(klucz);
+                const bezpKlucz = klucz.replace(/'/g, "\\'");
                 likedBox.innerHTML += `
-                    <div class="category-card" onclick="wybierzKategorieZDashboardu('${klucz}')">
+                    <div class="category-card" onclick="wybierzKategorieZDashboardu('${bezpKlucz}')">
                         <div class="category-text-wrap">
                             <span class="category-name">${info.etykieta}</span>
                             ${info.podtytul ? `<span class="category-sub">${info.podtytul}</span>` : ''}
                         </div>
-                        <button class="btn-heart liked" onclick="przelaczPolubienieKategorii(event, '${klucz}')">♥</button>
+                        <button class="btn-heart liked" onclick="przelaczPolubienieKategorii(event, '${bezpKlucz}')">♥</button>
                     </div>
                 `;
             });
@@ -633,7 +770,7 @@
         localStorage.setItem('wybranyRegion', wybranyRegion);
 
         synchronizujKontrolkiFiltrow();
-        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem(true);
+        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem();
         renderPiosenki();
     }
 
@@ -646,20 +783,15 @@
         localStorage.setItem('wybranyRegion', wybranyRegion);
 
         synchronizujKontrolkiFiltrow();
-        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem(false);
+        zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem();
         renderDashboard();
+        renderPiosenki();
     }
 
     function wyczyscSzukanie() {
         document.getElementById('search').value = '';
         document.getElementById('clear-search').style.display = 'none';
         zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem();
-        renderPiosenki();
-    }
-
-    function wlaczTrybWyszukiwania() {
-        document.getElementById('dashboard-view').style.display = 'none';
-        document.getElementById('search-results-view').style.display = 'block';
         renderPiosenki();
     }
 
@@ -670,24 +802,23 @@
         renderPiosenki();
     }
 
-    function zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem(wymusWyniki = false) {
+    function zarzadzajWidokamiMiedzyDashboardAWyszukiwaniem() {
         const szukajWartosc = document.getElementById('search').value;
         const dashboard = document.getElementById('dashboard-view');
-        const searchResults = document.getElementById('search-results-view');
+        const toolbarLeft = document.getElementById('toolbar-left');
 
-        if (wymusWyniki || szukajWartosc.trim() !== '' || wybranaKategoria !== "Wszystkie") {
+        if (szukajWartosc.trim() !== '' || wybranaKategoria !== "Wszystkie") {
             dashboard.style.display = 'none';
-            searchResults.style.display = 'block';
+            toolbarLeft.innerHTML = `<button class="btn-back-home" onclick="wrocDoDashboardu()">← Ekran główny</button>`;
         } else {
             dashboard.style.display = 'block';
-            searchResults.style.display = 'none';
+            toolbarLeft.innerHTML = `<span class="list-heading-label">Wszystkie piosenki</span>`;
         }
     }
 
     function renderPiosenki() {
         const box = document.getElementById('songs-box');
-        const szukajRaw = document.getElementById('search').value;
-        const szukaj = normalizujTekst(szukajRaw);
+        const szukaj = normalizujTekst(document.getElementById('search').value);
         box.innerHTML = '';
 
         aktualizujPrzyciskPolubieniaFiltra();
@@ -696,12 +827,12 @@
 
         bazyPiosenek.forEach(item => {
             const kat = pobierzKategoriePiosenki(item);
-            const reg = pobierzRegionPiosenki(item);
+            const sub = pobierzPodkategoriePiosenki(item);
 
             const pasujeKategoria = (wybranaKategoria === "Wszystkie") || (kat === wybranaKategoria);
-            const pasujeRegion = (wybranaKategoria !== "Tańce") || (wybranyRegion === "Wszystkie") || (reg === wybranyRegion);
+            const pasujePodkategoria = !maPodkategorie(wybranaKategoria) || (wybranyRegion === "Wszystkie") || (sub === wybranyRegion);
 
-            if (!pasujeKategoria || !pasujeRegion) return;
+            if (!pasujeKategoria || !pasujePodkategoria) return;
 
             const znormalizowanyTytul = normalizujTekst(item.tytul);
             const znormalizowanyTekst = normalizujTekst(item.tekst);
@@ -713,14 +844,13 @@
                 dopasowane.push({
                     item,
                     kat,
-                    reg,
-                    trafienieWTytule,
-                    trafienieWTekscie
+                    sub,
+                    trafienieWTytule
                 });
             }
         });
 
-        // Trafienia w tytule wyświetlaj wyżej niż trafienia tylko w tekście
+        // Trafienia w tytule na górze listy
         if (szukaj !== '') {
             dopasowane.sort((a, b) => (b.trafienieWTytule ? 1 : 0) - (a.trafienieWTytule ? 1 : 0));
         }
@@ -732,35 +862,26 @@
             return;
         }
 
-        const ukryjEtykieteKategorii = (wybranaKategoria !== "Wszystkie" && wybranaKategoria !== "Tańce") ||
-                                       (wybranaKategoria === "Tańce" && wybranyRegion !== "Wszystkie");
-
-        dopasowane.forEach(({ item, kat, reg, trafienieWTytule, trafienieWTekscie }) => {
-            const badgeText = ukryjEtykieteKategorii ? '' : ((kat === "Tańce" && reg) ? reg : kat);
-
-            // Pokaż fragment tekstu tylko wtedy, gdy wpisano frazę i padła ona w tekście piosenki
-            let snippetHtml = '';
-            if (szukaj !== '' && !trafienieWTytule && trafienieWTekscie) {
-                const czysteLinie = item.tekst.replace(/\[\/?(bis|ref|chl|dzi)\]/g, '').split('\n');
-                const pasujacaLinia = czysteLinie.find(l => normalizujTekst(l).includes(szukaj)) || czysteLinie[0];
-                snippetHtml = `<div class="song-snippet">„${pasujacaLinia.trim()}”</div>`;
-            }
+        dopasowane.forEach(({ item, kat, sub }) => {
+            const etykietaKategorii = (maPodkategorie(kat) && sub) ? `${kat} • ${sub}` : kat;
+            const czystyTekst = (item.tekst || '').replace(/\[\/?(bis|ref|chl|dzi)\]/g, '').trim();
+            const firstLine = czystyTekst.split('\n').find(l => l.trim() !== '') || '';
 
             const card = document.createElement('div');
             card.className = 'song-card';
             card.onclick = () => showSong(item.id);
             card.innerHTML = `
-                <div class="song-card-top">
-                    <div class="song-title">${item.tytul}</div>
-                    ${badgeText ? `<div class="song-badge">${badgeText}</div>` : ''}
-                </div>
-                ${snippetHtml}
+                <div class="song-title">${item.tytul}</div>
+                <div class="song-region">${etykietaKategorii}</div>
+                <div class="song-snippet">${firstLine}...</div>
             `;
             box.appendChild(card);
         });
     }
 
     function showSong(id) {
+        zatrzymajOdtwarzanieAudio();
+
         const indeks = bazyPiosenek.findIndex(p => p.id === id);
         if (indeks === -1) return;
         const piosenka = bazyPiosenek[indeks];
@@ -769,14 +890,14 @@
         dodajDoOstatnich(piosenka);
 
         const kat = pobierzKategoriePiosenki(piosenka);
-        const reg = pobierzRegionPiosenki(piosenka);
-        const metaTekst = (kat === "Tańce" && reg) ? `${kat} • ${reg}` : kat;
+        const sub = pobierzPodkategoriePiosenki(piosenka);
+        const metaTekst = (maPodkategorie(kat) && sub) ? `${kat} • ${sub}` : kat;
 
         document.getElementById('song-header').textContent = piosenka.tytul;
         const detalSprawdzenia = piosenka.sprawdzone ? '<span class="verified-check">✓</span>' : '';
         document.getElementById('song-meta').innerHTML = metaTekst + detalSprawdzenia;
 
-        let sformatowanyTekst = piosenka.tekst;
+        let sformatowanyTekst = piosenka.tekst || '';
 
         sformatowanyTekst = sformatowanyTekst.replace(/\n?\[bis\]([\s\S]*?)\[\/bis\]\n?/g, function(match, podtekst) {
             return '<div class="bis-block"><div class="bis-lines">' + podtekst.trim() + '</div><div class="bis-brace"><span class="bis-text">bis</span></div></div>';
@@ -796,7 +917,7 @@
 
         document.getElementById('song-lyrics').innerHTML = sformatowanyTekst;
 
-        // Strzałka do następnej piosenki wg kolejności w JSON
+        // 1. Strzałka do następnej piosenki wg kolejności w JSON
         const nextContainer = document.getElementById('next-song-container');
         if (piosenka.nastepnaStrzalka && indeks + 1 < bazyPiosenek.length) {
             const nastepna = bazyPiosenek[indeks + 1];
@@ -813,12 +934,39 @@
             nextContainer.innerHTML = '';
         }
 
+        // 2. Kafelki wersji audio pod przekierowaniem do następnej piosenki
+        const audioContainer = document.getElementById('song-audio-container');
+        const wersjeAudio = pobierzWersjeAudio(piosenka);
+
+        if (wersjeAudio.length > 0) {
+            const kafelkiHtml = wersjeAudio.map((w, idx) => {
+                const bezpGlos = w.glos.replace(/"/g, '&quot;');
+                const bezpPlik = w.plik.replace(/"/g, '&quot;');
+                return `<button type="button" class="audio-tile-btn" data-idx="${idx}" data-glos="${bezpGlos}" data-plik="${bezpPlik}" onclick="wybierzKafelekAudio(this)">▶ ${w.glos}</button>`;
+            }).join('');
+
+            audioContainer.innerHTML = `
+                <div class="audio-section-card">
+                    <span class="audio-section-label">Melodia</span>
+                    <div class="audio-tiles-grid">${kafelkiHtml}</div>
+                    <div id="audio-player-drawer" class="audio-player-drawer">
+                        <div id="audio-now-playing" class="audio-now-playing"></div>
+                        <audio id="main-song-audio" controls preload="metadata" onerror="document.getElementById('audio-error-msg').style.display='block'"></audio>
+                        <div id="audio-error-msg" class="audio-error-msg">Nie udało się załadować nagrania.</div>
+                    </div>
+                </div>
+            `;
+        } else {
+            audioContainer.innerHTML = '';
+        }
+
         document.getElementById('list-view').classList.remove('active');
         document.getElementById('song-view').className = 'view active';
         window.scrollTo(0, 0);
     }
 
     function showList() {
+        zatrzymajOdtwarzanieAudio();
         localStorage.removeItem('ostatniaPiosenkaId');
         document.getElementById('song-view').className = 'view';
         document.getElementById('list-view').className = 'view active';
